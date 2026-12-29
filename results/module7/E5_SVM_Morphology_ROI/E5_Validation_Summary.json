@@ -1,0 +1,21 @@
+{
+    "method": "E5",
+    "split": "validation",
+    "patients": 55,
+    "total_slices": 7231,
+    "positive_slices": 3597,
+    "negative_slices": 3634,
+    "mean_dice_all": 0.7266153732954822,
+    "mean_dice_positive": 0.5074105544341483,
+    "mean_iou_positive": 0.4219251348185731,
+    "mean_patient_dice": 0.5824801411031489,
+    "global_dice": 0.6393658314038813,
+    "global_iou": 0.4699028189653425,
+    "global_precision": 0.5546762360393931,
+    "global_recall": 0.7545768371331458,
+    "negative_slice_fp_rate": 0.056411667583929556,
+    "positive_slice_miss_rate": 0.23908812899638587,
+    "total_tp": 4033346,
+    "total_fp": 3238186,
+    "total_fn": 1311830
+}

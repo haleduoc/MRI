@@ -1,0 +1,1307 @@
+{
+    "methods": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7A",
+        "E7B"
+    ],
+    "validation_patients": 55,
+    "validation_slices": 7231,
+    "original_image_shape": [
+        240,
+        240
+    ],
+    "original_gt_positive_pixels": 5345176,
+    "original_flair_wt_geometry": "PASS",
+    "all_methods_gt_pixel_counts_match": true,
+    "all_methods_evaluation_size_match": true,
+    "standardized_metric_formulas": true,
+    "exact_method_gt_hashes_verified": false,
+    "method_geometry_source_review": "PENDING_REVIEW",
+    "geometry_records": [
+        {
+            "patient_id": "BraTS20_Training_004",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_004/BraTS20_Training_004_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_004_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_013",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_013/BraTS20_Training_013_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_013_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_014",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_014/BraTS20_Training_014_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_014_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_016",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_016/BraTS20_Training_016_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_016_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_017",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_017/BraTS20_Training_017_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_017_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_023",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_023/BraTS20_Training_023_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_023_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_041",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_041/BraTS20_Training_041_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_041_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_045",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_045/BraTS20_Training_045_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_045_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_048",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_048/BraTS20_Training_048_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_048_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_050",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_050/BraTS20_Training_050_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_050_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_053",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_053/BraTS20_Training_053_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_053_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_058",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_058/BraTS20_Training_058_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_058_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_064",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_064/BraTS20_Training_064_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_064_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_072",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_072/BraTS20_Training_072_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_072_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_080",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_080/BraTS20_Training_080_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_080_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_082",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_082/BraTS20_Training_082_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_082_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_102",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_102/BraTS20_Training_102_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_102_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_111",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_111/BraTS20_Training_111_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_111_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_112",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_112/BraTS20_Training_112_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_112_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_113",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_113/BraTS20_Training_113_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_113_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_115",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_115/BraTS20_Training_115_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_115_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_120",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_120/BraTS20_Training_120_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_120_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_126",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_126/BraTS20_Training_126_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_126_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_136",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_136/BraTS20_Training_136_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_136_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_141",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_141/BraTS20_Training_141_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_141_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_143",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_143/BraTS20_Training_143_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_143_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_151",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_151/BraTS20_Training_151_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_151_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_173",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_173/BraTS20_Training_173_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_173_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_175",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_175/BraTS20_Training_175_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_175_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_177",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_177/BraTS20_Training_177_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_177_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_184",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_184/BraTS20_Training_184_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_184_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_186",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_186/BraTS20_Training_186_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_186_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_194",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_194/BraTS20_Training_194_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_194_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_195",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_195/BraTS20_Training_195_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_195_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_215",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_215/BraTS20_Training_215_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_215_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_217",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_217/BraTS20_Training_217_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_217_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_230",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_230/BraTS20_Training_230_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_230_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_236",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_236/BraTS20_Training_236_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_236_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_259",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_259/BraTS20_Training_259_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_259_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_275",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_275/BraTS20_Training_275_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_275_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_280",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_280/BraTS20_Training_280_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_280_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_283",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_283/BraTS20_Training_283_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_283_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_288",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_288/BraTS20_Training_288_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_288_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_302",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_302/BraTS20_Training_302_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_302_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_303",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_303/BraTS20_Training_303_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_303_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_309",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_309/BraTS20_Training_309_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_309_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_310",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_310/BraTS20_Training_310_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_310_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_328",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_328/BraTS20_Training_328_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_328_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_333",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_333/BraTS20_Training_333_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_333_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_339",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_339/BraTS20_Training_339_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_339_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_347",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_347/BraTS20_Training_347_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_347_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_353",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_353/BraTS20_Training_353_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_353_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_357",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_357/BraTS20_Training_357_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_357_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_360",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_360/BraTS20_Training_360_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_360_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        },
+        {
+            "patient_id": "BraTS20_Training_362",
+            "flair_path": "/kaggle/input/datasets/awsaf49/brats20-dataset-training-validation/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData/BraTS20_Training_362/BraTS20_Training_362_flair.nii",
+            "wt_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/wt_masks/BraTS20_Training_362_wt.nii",
+            "shape": [
+                240,
+                240,
+                155
+            ],
+            "flair_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "wt_orientation": [
+                "L",
+                "P",
+                "S"
+            ],
+            "affine_match": true,
+            "shape_match": true
+        }
+    ],
+    "method_audits": [
+        {
+            "method": "E1",
+            "patients": 55,
+            "slices": 7231,
+            "original_gt_pixel_counts_match": true,
+            "original_evaluation_size_match": true,
+            "gt_hash_match": null
+        },
+        {
+            "method": "E2",
+            "patients": 55,
+            "slices": 7231,
+            "original_gt_pixel_counts_match": true,
+            "original_evaluation_size_match": true,
+            "gt_hash_match": null
+        },
+        {
+            "method": "E3",
+            "patients": 55,
+            "slices": 7231,
+            "original_gt_pixel_counts_match": true,
+            "original_evaluation_size_match": true,
+            "gt_hash_match": null
+        },
+        {
+            "method": "E4",
+            "patients": 55,
+            "slices": 7231,
+            "original_gt_pixel_counts_match": true,
+            "original_evaluation_size_match": true,
+            "gt_hash_match": null
+        },
+        {
+            "method": "E5",
+            "patients": 55,
+            "slices": 7231,
+            "original_gt_pixel_counts_match": true,
+            "original_evaluation_size_match": true,
+            "gt_hash_match": null
+        },
+        {
+            "method": "E6",
+            "patients": 55,
+            "slices": 7231,
+            "original_gt_pixel_counts_match": true,
+            "original_evaluation_size_match": true,
+            "gt_hash_match": null
+        },
+        {
+            "method": "E7A",
+            "patients": 55,
+            "slices": 7231,
+            "original_gt_pixel_counts_match": true,
+            "original_evaluation_size_match": true,
+            "gt_hash_match": null
+        },
+        {
+            "method": "E7B",
+            "patients": 55,
+            "slices": 7231,
+            "original_gt_pixel_counts_match": true,
+            "original_evaluation_size_match": true,
+            "gt_hash_match": null
+        }
+    ],
+    "source_cells_found": 13,
+    "training_performed": false,
+    "test_inference_performed": false,
+    "elapsed_seconds": 3.8522756099700928
+}

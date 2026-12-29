@@ -1,0 +1,19 @@
+{
+    "methods_expected": 8,
+    "methods_loaded": 8,
+    "methods_recomputed": 8,
+    "missing_pixel_count_methods": [],
+    "validation_patients": 55,
+    "validation_slices": 7231,
+    "same_evaluation_size": true,
+    "same_gt_pixel_counts": true,
+    "ground_truth_mask_identity_verified": false,
+    "geometry_identity_verified": false,
+    "standardized_patient_dice": true,
+    "empty_mask_dice": 1.0,
+    "numeric_comparability_checks_pass": true,
+    "proposed_primary_metric": "mean_patient_dice",
+    "ranking_status": "PROVISIONAL",
+    "training_performed": false,
+    "test_inference_performed": false
+}

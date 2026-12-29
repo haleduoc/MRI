@@ -1,0 +1,3 @@
+branch,total_components,patients_with_components,positive_prediction_slices,total_predicted_pixels
+Branch_A,4064,55,3194,1463726
+Branch_B,5188,55,3313,2529676

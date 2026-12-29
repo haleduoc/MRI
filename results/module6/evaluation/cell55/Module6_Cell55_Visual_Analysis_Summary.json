@@ -1,0 +1,29 @@
+{
+    "cell": "55",
+    "name": "Validation Visual Failure Analysis",
+    "validation_patients": 55,
+    "validation_slices": 7231,
+    "branches": {
+        "Branch_A": {
+            "selected_cases": 9,
+            "visualization": "/kaggle/working/module5_6/evaluation/cell55/Branch_A_Failure_Analysis.png",
+            "worst_dice": 0.0,
+            "best_dice": 0.987139689578714
+        },
+        "Branch_B": {
+            "selected_cases": 9,
+            "visualization": "/kaggle/working/module5_6/evaluation/cell55/Branch_B_Failure_Analysis.png",
+            "worst_dice": 0.0,
+            "best_dice": 0.9908256880733946
+        }
+    },
+    "total_selected_cases": 18,
+    "restrictions": {
+        "training": false,
+        "inference": false,
+        "test_access": false,
+        "cache_modified": false,
+        "checkpoint_modified": false
+    },
+    "processing_seconds": 12.11693286895752
+}

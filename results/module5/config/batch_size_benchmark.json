@@ -1,0 +1,5 @@
+{
+  "status": "SKIPPED_CPU",
+  "reason": "CUDA unavailable; main training keeps its configured batch size",
+  "recommended_batch_size": 32
+}

@@ -1,0 +1,9 @@
+filename,path,size_mb,source
+Module5_Training_Summary.csv,/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/evaluation/Module5_Training_Summary.csv,0.0,/kaggle/input
+best_unet_A.pth,/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/models/best_unet_A.pth,88.951,/kaggle/input
+best_unet_B.pth,/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/models/best_unet_B.pth,88.952,/kaggle/input
+last_unet_A.pth,/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/models/last_unet_A.pth,88.953,/kaggle/input
+last_unet_B.pth,/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/models/last_unet_B.pth,88.953,/kaggle/input
+phan_chia_benh_nhan.csv,/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/metadata/module2/phan_chia_benh_nhan.csv,0.011,/kaggle/input
+FullDataset_Module3_Config_3Splits.json,/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/metadata/module3/FullDataset_Module3_Config_3Splits.json,0.001,/kaggle/input
+FullDataset_ValidSlices_3Splits.csv,/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/metadata/module3/FullDataset_ValidSlices_3Splits.csv,1.938,/kaggle/input

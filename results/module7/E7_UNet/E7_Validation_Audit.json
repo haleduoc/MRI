@@ -1,0 +1,29 @@
+{
+    "method": "E7_UNet",
+    "branches": [
+        "A",
+        "B"
+    ],
+    "split": "validation",
+    "patients": 55,
+    "slices_per_branch": 7231,
+    "total_predictions": 14462,
+    "positive_slices": 3597,
+    "negative_slices": 3634,
+    "threshold": 0.5,
+    "device": "cpu",
+    "batch_size": 8,
+    "checkpoint_integrity": "PASS",
+    "geometry_check": "PASS",
+    "label_check": "PASS",
+    "per_slice_audit": "PASS",
+    "per_patient_audit": "PASS",
+    "evaluation_space": "original_MRI_space",
+    "empty_mask_dice_convention": 1.0,
+    "original_cache_exact_match_verified": false,
+    "module6_postprocessing_applied": false,
+    "training_performed": false,
+    "test_used": false,
+    "elapsed_seconds": 961.2517511844635,
+    "status": "PASS"
+}

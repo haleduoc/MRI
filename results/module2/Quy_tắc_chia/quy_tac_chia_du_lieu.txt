@@ -1,4 +1,6 @@
+QUY TẮC CHIA DỮ LIỆU THEO BỆNH NHÂN
 Seed ngẫu nhiên: 42
+Ngày tạo split: 2026-12-21
 Bệnh nhân hợp lệ: 368; bị loại: 1
 Train/test/validation: 70/15/15 (258/55/55)
 Xáo trộn và chia ở cấp patient ID trước khi tạo lát 2D; mỗi bệnh nhân chỉ thuộc một tập.

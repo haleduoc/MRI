@@ -1,0 +1,3 @@
+split,positive_removed,outside_roi_pixels,positive_lost_A,positive_lost_B
+train,12,0,108,99
+validation,2,0,33,21

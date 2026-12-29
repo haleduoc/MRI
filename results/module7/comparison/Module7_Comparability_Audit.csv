@@ -1,0 +1,9 @@
+method_folder,file,branch,rows,patients,missing_slices,extra_slices,duplicates,exact_slice_match,label_match,pixel_counts_available,dice_formula_match,iou_formula_match,gt_pixels_available,tn_available
+E1_Otsu,/kaggle/working/module7/E1_Otsu/E1_Validation_PerSlice.csv,single,7231,55,0,0,0,True,True,True,True,True,True,True
+E2_Preprocessing_Otsu,/kaggle/working/module7/E2_Preprocessing_Otsu/E2_Validation_PerSlice.csv,single,7231,55,0,0,0,True,True,True,True,True,True,True
+E3_Watershed,/kaggle/working/module7/E3_Watershed/E3_Validation_PerSlice.csv,single,7231,55,0,0,0,True,True,True,True,True,True,True
+E4_Morphology_ROI,/kaggle/working/module7/E4_Morphology_ROI/E4_Validation_PerSlice.csv,single,7231,55,0,0,0,True,True,True,True,True,True,True
+E5_SVM_Morphology_ROI,/kaggle/working/module7/E5_SVM_Morphology_ROI/E5_Validation_PerSlice.csv,single,7231,55,0,0,0,True,True,True,True,True,True,True
+E6_CNN_Morphology_ROI,/kaggle/working/module7/E6_CNN_Morphology_ROI/E6_Validation_PerSlice.csv,single,7231,55,0,0,0,True,True,True,True,True,True,True
+E7_Unet,/kaggle/working/module7/E7_Unet/E7_Validation_PerSlice.csv,A,7231,55,0,0,0,True,True,True,True,True,True,True
+E7_Unet,/kaggle/working/module7/E7_Unet/E7_Validation_PerSlice.csv,B,7231,55,0,0,0,True,True,True,True,True,True,True

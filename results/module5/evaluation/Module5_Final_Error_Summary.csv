@@ -1,0 +1,3 @@
+branch,positive_slices,negative_slices,false_positive_slices,complete_miss_slices,mean_positive_dice,worst_dice,best_dice
+A,3853,3491,48,568,0.7234136589443084,0.0,0.99325842685469
+B,3853,3491,131,493,0.733055586322056,0.0,0.9848293298998212

@@ -1,0 +1,4 @@
+cache_index,patient_id,slice_index,split,percentile_1,percentile_99,nonzero_before,nonzero_after,mask_pixels
+17300,BraTS20_Training_153,9,train,3.0,3.0,0,671,0
+17301,BraTS20_Training_153,10,train,3.0,3.0,0,759,0
+38843,BraTS20_Training_343,3,train,0.5,0.5,0,333,0

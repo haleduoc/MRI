@@ -1,3 +1,5 @@
+"""Bản script đồng bộ; notebook buoi4_module3_4.ipynb là nơi sửa chính cho quy trình 3 tập."""
+
 from __future__ import annotations
 
 import glob
@@ -145,6 +147,10 @@ def run_module3_3splits(kaggle_root: str | Path | None = None, out_dir: Path = O
 
     df_all = pd.DataFrame(all_rows)
     df_valid = df_all[df_all["is_valid"] == 1].drop(columns=["is_valid"]).reset_index(drop=True)
+    assert (df_all["label"] == (df_all["wt_pixels"] > 0).astype(int)).all(), "Nhãn lát không khớp WT"
+    excluded_positive = df_all[(df_all["is_valid"] == 0) & (df_all["label"] == 1)]
+    assert (excluded_positive["brain_pixels"] < BRAIN_MIN_PX).all(), "Lát WT dương bị loại sai quy tắc FLAIR"
+    excluded_by_split = {sp: int((excluded_positive["split"] == sp).sum()) for sp in ["train", "validation", "test"]}
 
     stats_rows = []
     for sp in ["train", "validation", "test"]:
@@ -184,6 +190,9 @@ def run_module3_3splits(kaggle_root: str | Path | None = None, out_dir: Path = O
         },
         "output_size": list(OUT_SIZE),
         "multi_filter_augmentation_variants": MULTI_FILTER_VARIANTS,
+        "lost_positive_slices_check": len(excluded_positive),
+        "excluded_positive_slices_by_split": excluded_by_split,
+        "excluded_positive_slice_reason": f"brain_pixels < {BRAIN_MIN_PX} trên FLAIR; quy tắc lọc không dùng nhãn WT",
         "elapsed_sec": round(time.time() - t_start, 1),
     }
 

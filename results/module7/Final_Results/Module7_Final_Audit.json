@@ -1,0 +1,43 @@
+{
+    "status": "PASS",
+    "module": 7,
+    "experiment_lock": "PASS",
+    "experiment_lock_sha256": "14c5f63d6b9711329aea40f74e250033e758c8dc23b49a6ec14f4ef57656228f",
+    "locked_artifacts_verified": 110,
+    "locked_artifacts_expected": 110,
+    "test_patients": 55,
+    "test_slices": 7344,
+    "positive_slices": 3853,
+    "negative_slices": 3491,
+    "methods_evaluated": 8,
+    "evaluation_records": 58752,
+    "patient_metric_records": 440,
+    "selected_method": "E7B",
+    "training_performed": false,
+    "inference_performed_in_cell15": false,
+    "threshold_tuning_performed": false,
+    "model_reselection_performed": false,
+    "thresholds": {
+        "E5": 0.7586304260884691,
+        "E6": 0.9915821075439453,
+        "E7A": 0.5,
+        "E7B": 0.5
+    },
+    "E7B_test_results": {
+        "mean_patient_dice": 0.8149936936583106,
+        "global_dice": 0.8319220285373864,
+        "global_iou": 0.7122144658679692,
+        "global_precision": 0.8928258373560167,
+        "global_recall": 0.7787966796701561,
+        "negative_slice_fp_rate": 0.0942423374391291,
+        "ci95_lower": 0.7805132552742013,
+        "ci95_upper": 0.8441425859711309
+    },
+    "statistical_comparisons": 7,
+    "significant_after_holm": 7,
+    "patient_checkpoints": 55,
+    "figures": 60,
+    "validation_values_source": "Previously reported; not independently verified in Cell 15",
+    "test_elapsed_minutes": 22.409521742661795,
+    "backup_scope": "Module7 working directory and externally located locked artifacts"
+}

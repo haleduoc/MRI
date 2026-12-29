@@ -1,7 +1,8 @@
 === TỔNG HỢP KẾT QUẢ MODULE 3 — FULL DATASET (3 TẬP TRAIN / VALIDATION / TEST) ===
 Thời gian chạy: 436.2 giây
 Khung ROI cố định (chỉ đo trên 258 ca train, lề m=4px): [39:204, 13:215] -> kích thước 165 x 202
-Kiểm tra lát có u bị loại nhầm (bắt buộc = 0): 15
+Lát WT dương bị loại: 15 (train 12, validation 2, test 1).
+Lý do: brain_pixels < 500 trên FLAIR; lọc không dùng nhãn WT.
 
        tap  so_benh_nhan  tong_lat_M2  lat_rong_bi_loai  ty_le_loai_%  lat_hop_le_M3  lat_duong_WT1  ty_le_duong_%  lat_am_WT0  ty_le_am_%
      train           258        39990              5740         14.35          34250          16889          49.31       17361       50.69

@@ -1,0 +1,8 @@
+{
+    "method": "Marker-controlled Watershed",
+    "input": "P3_BF_Std_sr25",
+    "low_percentile": 50,
+    "high_percentile": 90,
+    "evaluation_space": "original_240x240",
+    "split": "validation"
+}

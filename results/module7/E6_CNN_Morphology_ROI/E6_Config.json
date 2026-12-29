@@ -1,0 +1,53 @@
+{
+    "method": "CNN + Morphology ROI",
+    "base_segmentation": "E4",
+    "preprocessing": "P3_BF_Std_sr25",
+    "image_size": 128,
+    "input_channels": 1,
+    "batch_size": 64,
+    "max_epochs": 20,
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "loss": "BCEWithLogitsLoss",
+    "early_stopping_patience": 5,
+    "checkpoint_selection": "validation_roc_auc",
+    "threshold_selection": "mean_patient_dice",
+    "seed": 42,
+    "train_split": "train",
+    "selection_split": "validation",
+    "test_used": false,
+    "trainable_parameters": 360033,
+    "positive_weight": 1.0279471845579964,
+    "best_epoch": 6,
+    "best_validation_auc": 0.9682374583234453,
+    "selected_threshold": 0.9915821075439453,
+    "base_e4_config": {
+        "method": "Watershed + Morphology ROI",
+        "base_method": "E3_Watershed",
+        "base_config": {
+            "method": "Marker-controlled Watershed",
+            "input": "P3_BF_Std_sr25",
+            "low_percentile": 50,
+            "high_percentile": 90,
+            "evaluation_space": "original_240x240",
+            "split": "validation"
+        },
+        "roi": [
+            20,
+            222,
+            13,
+            215
+        ],
+        "opening_kernel": 3,
+        "closing_kernel": 5,
+        "min_component_area": 100,
+        "hole_filling": true,
+        "evaluation_space": "original_240x240",
+        "split": "validation"
+    },
+    "validation_roc_auc": 0.9682374583234453,
+    "epochs_completed": 11,
+    "prediction_audit": "PASS",
+    "prediction_audit_samples": 10,
+    "elapsed_minutes": 98.64088489611943
+}

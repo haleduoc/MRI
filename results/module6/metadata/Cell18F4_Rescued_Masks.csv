@@ -1,0 +1,9 @@
+branch,patient_id,slice_index,original_pixels,nearest_pixels,area_pixels,adaptive_pixels,added_pixels,added_y,added_x
+A,BraTS20_Training_162,129,1,0,1,1,1,77,41
+A,BraTS20_Training_249,72,1,0,1,1,1,46,73
+A,BraTS20_Training_057,67,1,0,2,1,1,50,47
+A,BraTS20_Training_082,93,1,0,1,1,1,75,47
+B,BraTS20_Training_280,108,3,0,3,1,1,27,72
+B,BraTS20_Training_007,35,1,0,2,1,1,23,45
+B,BraTS20_Training_070,33,2,0,2,1,1,108,67
+B,BraTS20_Training_057,66,3,0,3,1,1,43,49

@@ -1,0 +1,35 @@
+{
+  "module": 5,
+  "status": "completed",
+  "dataset": {
+    "train_patients": 258,
+    "validation_patients": 55,
+    "test_patients": 55,
+    "train_slices": 34250,
+    "validation_slices": 7231,
+    "test_slices": 7344,
+    "test_positive_slices": 3853,
+    "test_negative_slices": 3491
+  },
+  "models": {
+    "A": {
+      "best_epoch": 16,
+      "pixel_dice": 0.876308563624728,
+      "patient_macro_dice": 0.8380258802210523,
+      "fp_rate": 0.0137496419364079
+    },
+    "B": {
+      "best_epoch": 15,
+      "pixel_dice": 0.8753834140325628,
+      "patient_macro_dice": 0.8415941100022754,
+      "fp_rate": 0.0375250644514465
+    }
+  },
+  "best_slice_macro_dice": "B",
+  "best_patient_macro_dice": "B",
+  "best_pixel_dice": "A",
+  "lowest_fp_rate": "A",
+  "report": "/kaggle/working/module5_6/evaluation/Module5_Final_Report.md",
+  "comparison": "/kaggle/working/module5_6/evaluation/Module5_Final_Comparison.csv",
+  "error_summary": "/kaggle/working/module5_6/evaluation/Module5_Final_Error_Summary.csv"
+}

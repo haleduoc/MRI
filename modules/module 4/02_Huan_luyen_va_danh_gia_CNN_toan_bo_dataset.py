@@ -1,4 +1,6 @@
-"""Module 4 - Phần 2: Huấn luyện mô hình CNN 2D trên tập R, quét chọn ngưỡng quyết định tối ưu tau* trên tập S và đánh giá xác nhận trên tập C.
+"""BẢN LƯU R/S/C: không chạy cho quy trình train/validation/test hiện tại.
+
+Module 4 - Phần 2: Huấn luyện mô hình CNN 2D trên tập R, quét chọn ngưỡng quyết định tối ưu tau* trên tập S và đánh giá xác nhận trên tập C.
 
 Thực nghiệm đối chứng công bằng với cùng SEED = 42 giữa 3 nhánh:
 - Nhánh A (Baseline): Chuẩn hóa Min-Max toàn khung + Resize Bilinear 128x128.

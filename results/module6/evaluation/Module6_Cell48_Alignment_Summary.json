@@ -1,0 +1,19 @@
+{
+    "cell": "48",
+    "validation_patients": 55,
+    "validation_slices": 7231,
+    "branch_A_best_method": "A_full_nearest",
+    "branch_A_global_dice": 0.024992084557637736,
+    "branch_A_pass": false,
+    "branch_B_best_method": "B_roi_nearest",
+    "branch_B_global_dice": 0.02499911878761416,
+    "branch_B_pass": false,
+    "source_geometry_pass": true,
+    "manifest_mismatches": 0,
+    "alignment_verified": false,
+    "training": false,
+    "inference": false,
+    "test_access": false,
+    "cache_modified": false,
+    "checkpoint_modified": false
+}

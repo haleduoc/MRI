@@ -1,0 +1,66 @@
+[
+  {
+    "name": "E5_SVM_C",
+    "type": "float"
+  },
+  {
+    "name": "E7_MODELS",
+    "type": "dict"
+  },
+  {
+    "name": "E7_MODEL_A",
+    "type": "E7UNet2D"
+  },
+  {
+    "name": "E7_MODEL_B",
+    "type": "E7UNet2D"
+  },
+  {
+    "name": "MODEL_ROOT",
+    "type": "PosixPath"
+  },
+  {
+    "name": "best_model_path",
+    "type": "PosixPath"
+  },
+  {
+    "name": "cnn_e6",
+    "type": "E6CNN"
+  },
+  {
+    "name": "df_svm_cnn",
+    "type": "DataFrame"
+  },
+  {
+    "name": "hybrid_model_records",
+    "type": "list"
+  },
+  {
+    "name": "hybrid_models_available",
+    "type": "bool"
+  },
+  {
+    "name": "model_extensions",
+    "type": "set"
+  },
+  {
+    "name": "model_objects",
+    "type": "list"
+  },
+  {
+    "name": "svm_converged",
+    "type": "bool"
+  },
+  {
+    "name": "svm_e5",
+    "type": "Pipeline"
+  },
+  {
+    "name": "visual_cnn_prob",
+    "type": "float"
+  },
+  {
+    "name": "visual_svm_score",
+    "type": "float"
+  }
+]

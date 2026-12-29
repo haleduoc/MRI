@@ -1,0 +1,840 @@
+{
+    "reference_patients": 55,
+    "reference_slices": 7231,
+    "method_directories": [
+        "E1_Otsu",
+        "E2_Preprocessing_Otsu",
+        "E3_Watershed",
+        "E4_Morphology_ROI",
+        "E5_SVM_Morphology_ROI",
+        "E6_CNN_Morphology_ROI",
+        "E7_UNet",
+        "E7_Unet"
+    ],
+    "csv_inventory": [
+        {
+            "method_folder": "E1_Otsu",
+            "file": "/kaggle/working/module7/E1_Otsu/E1_Validation_PerPatient.csv",
+            "filename": "E1_Validation_PerPatient.csv",
+            "columns": [
+                "patient_id",
+                "tp",
+                "fp",
+                "fn",
+                "dice"
+            ]
+        },
+        {
+            "method_folder": "E1_Otsu",
+            "file": "/kaggle/working/module7/E1_Otsu/E1_Validation_PerSlice.csv",
+            "filename": "E1_Validation_PerSlice.csv",
+            "columns": [
+                "method",
+                "patient_id",
+                "split",
+                "slice_index",
+                "label",
+                "threshold",
+                "dice",
+                "iou",
+                "precision",
+                "recall",
+                "tp",
+                "fp",
+                "fn",
+                "tn",
+                "gt_pixels",
+                "pred_pixels"
+            ]
+        },
+        {
+            "method_folder": "E2_Preprocessing_Otsu",
+            "file": "/kaggle/working/module7/E2_Preprocessing_Otsu/E2_Validation_PerPatient.csv",
+            "filename": "E2_Validation_PerPatient.csv",
+            "columns": [
+                "patient_id",
+                "tp",
+                "fp",
+                "fn",
+                "dice"
+            ]
+        },
+        {
+            "method_folder": "E2_Preprocessing_Otsu",
+            "file": "/kaggle/working/module7/E2_Preprocessing_Otsu/E2_Validation_PerSlice.csv",
+            "filename": "E2_Validation_PerSlice.csv",
+            "columns": [
+                "method",
+                "patient_id",
+                "split",
+                "slice_index",
+                "label",
+                "threshold",
+                "dice",
+                "iou",
+                "precision",
+                "recall",
+                "tp",
+                "fp",
+                "fn",
+                "tn",
+                "gt_pixels",
+                "pred_pixels"
+            ]
+        },
+        {
+            "method_folder": "E3_Watershed",
+            "file": "/kaggle/working/module7/E3_Watershed/E3_Validation_PerPatient.csv",
+            "filename": "E3_Validation_PerPatient.csv",
+            "columns": [
+                "patient_id",
+                "tp",
+                "fp",
+                "fn",
+                "dice"
+            ]
+        },
+        {
+            "method_folder": "E3_Watershed",
+            "file": "/kaggle/working/module7/E3_Watershed/E3_Validation_PerSlice.csv",
+            "filename": "E3_Validation_PerSlice.csv",
+            "columns": [
+                "method",
+                "patient_id",
+                "split",
+                "slice_index",
+                "label",
+                "low_threshold",
+                "high_threshold",
+                "dice",
+                "iou",
+                "precision",
+                "recall",
+                "tp",
+                "fp",
+                "fn",
+                "tn",
+                "gt_pixels",
+                "pred_pixels"
+            ]
+        },
+        {
+            "method_folder": "E4_Morphology_ROI",
+            "file": "/kaggle/working/module7/E4_Morphology_ROI/E4_Validation_PerPatient.csv",
+            "filename": "E4_Validation_PerPatient.csv",
+            "columns": [
+                "patient_id",
+                "tp",
+                "fp",
+                "fn",
+                "dice"
+            ]
+        },
+        {
+            "method_folder": "E4_Morphology_ROI",
+            "file": "/kaggle/working/module7/E4_Morphology_ROI/E4_Validation_PerSlice.csv",
+            "filename": "E4_Validation_PerSlice.csv",
+            "columns": [
+                "method",
+                "patient_id",
+                "split",
+                "slice_index",
+                "label",
+                "pixels_before_morphology",
+                "pixels_after_morphology",
+                "dice",
+                "iou",
+                "precision",
+                "recall",
+                "tp",
+                "fp",
+                "fn",
+                "tn",
+                "gt_pixels",
+                "pred_pixels"
+            ]
+        },
+        {
+            "method_folder": "E5_SVM_Morphology_ROI",
+            "file": "/kaggle/working/module7/E5_SVM_Morphology_ROI/E5_Threshold_Search.csv",
+            "filename": "E5_Threshold_Search.csv",
+            "columns": [
+                "threshold",
+                "mean_patient_dice",
+                "global_dice",
+                "mean_dice_positive",
+                "negative_slice_fp_rate",
+                "positive_slice_miss_rate",
+                "classification_recall"
+            ]
+        },
+        {
+            "method_folder": "E5_SVM_Morphology_ROI",
+            "file": "/kaggle/working/module7/E5_SVM_Morphology_ROI/E5_Validation_PerPatient.csv",
+            "filename": "E5_Validation_PerPatient.csv",
+            "columns": [
+                "patient_id",
+                "tp",
+                "fp",
+                "fn",
+                "dice"
+            ]
+        },
+        {
+            "method_folder": "E5_SVM_Morphology_ROI",
+            "file": "/kaggle/working/module7/E5_SVM_Morphology_ROI/E5_Validation_PerSlice.csv",
+            "filename": "E5_Validation_PerSlice.csv",
+            "columns": [
+                "patient_id",
+                "split",
+                "slice_index",
+                "label",
+                "svm_score",
+                "method",
+                "pixels_before_morphology",
+                "pixels_after_morphology",
+                "dice",
+                "iou",
+                "precision",
+                "recall",
+                "tp",
+                "fp",
+                "fn",
+                "tn",
+                "gt_pixels",
+                "pred_pixels",
+                "svm_prediction",
+                "svm_threshold"
+            ]
+        },
+        {
+            "method_folder": "E5_SVM_Morphology_ROI",
+            "file": "/kaggle/working/module7/E5_SVM_Morphology_ROI/E5_Validation_Scores.csv",
+            "filename": "E5_Validation_Scores.csv",
+            "columns": [
+                "patient_id",
+                "split",
+                "slice_index",
+                "label",
+                "svm_score"
+            ]
+        },
+        {
+            "method_folder": "E5_SVM_Morphology_ROI",
+            "file": "/kaggle/working/module7/E5_SVM_Morphology_ROI/Train_Metadata.csv",
+            "filename": "Train_Metadata.csv",
+            "columns": [
+                "patient_id",
+                "split",
+                "slice_index",
+                "label"
+            ]
+        },
+        {
+            "method_folder": "E5_SVM_Morphology_ROI",
+            "file": "/kaggle/working/module7/E5_SVM_Morphology_ROI/Validation_Metadata.csv",
+            "filename": "Validation_Metadata.csv",
+            "columns": [
+                "patient_id",
+                "split",
+                "slice_index",
+                "label"
+            ]
+        },
+        {
+            "method_folder": "E6_CNN_Morphology_ROI",
+            "file": "/kaggle/working/module7/E6_CNN_Morphology_ROI/E6_Threshold_Search.csv",
+            "filename": "E6_Threshold_Search.csv",
+            "columns": [
+                "threshold",
+                "mean_patient_dice",
+                "global_dice",
+                "mean_dice_positive",
+                "negative_slice_fp_rate",
+                "positive_slice_miss_rate",
+                "classification_recall"
+            ]
+        },
+        {
+            "method_folder": "E6_CNN_Morphology_ROI",
+            "file": "/kaggle/working/module7/E6_CNN_Morphology_ROI/E6_Training_History.csv",
+            "filename": "E6_Training_History.csv",
+            "columns": [
+                "epoch",
+                "train_loss",
+                "train_accuracy",
+                "val_loss",
+                "val_accuracy",
+                "val_f1",
+                "val_roc_auc"
+            ]
+        },
+        {
+            "method_folder": "E6_CNN_Morphology_ROI",
+            "file": "/kaggle/working/module7/E6_CNN_Morphology_ROI/E6_Validation_PerPatient.csv",
+            "filename": "E6_Validation_PerPatient.csv",
+            "columns": [
+                "patient_id",
+                "tp",
+                "fp",
+                "fn",
+                "dice"
+            ]
+        },
+        {
+            "method_folder": "E6_CNN_Morphology_ROI",
+            "file": "/kaggle/working/module7/E6_CNN_Morphology_ROI/E6_Validation_PerSlice.csv",
+            "filename": "E6_Validation_PerSlice.csv",
+            "columns": [
+                "patient_id",
+                "split",
+                "slice_index",
+                "label",
+                "cnn_probability",
+                "method",
+                "pixels_before_morphology",
+                "pixels_after_morphology",
+                "dice",
+                "iou",
+                "precision",
+                "recall",
+                "tp",
+                "fp",
+                "fn",
+                "tn",
+                "gt_pixels",
+                "pred_pixels",
+                "cnn_prediction",
+                "cnn_threshold"
+            ]
+        },
+        {
+            "method_folder": "E6_CNN_Morphology_ROI",
+            "file": "/kaggle/working/module7/E6_CNN_Morphology_ROI/E6_Validation_Scores.csv",
+            "filename": "E6_Validation_Scores.csv",
+            "columns": [
+                "patient_id",
+                "split",
+                "slice_index",
+                "label",
+                "cnn_probability"
+            ]
+        },
+        {
+            "method_folder": "E6_CNN_Morphology_ROI",
+            "file": "/kaggle/working/module7/E6_CNN_Morphology_ROI/train_Metadata.csv",
+            "filename": "train_Metadata.csv",
+            "columns": [
+                "patient_id",
+                "split",
+                "slice_index",
+                "label"
+            ]
+        },
+        {
+            "method_folder": "E6_CNN_Morphology_ROI",
+            "file": "/kaggle/working/module7/E6_CNN_Morphology_ROI/validation_Metadata.csv",
+            "filename": "validation_Metadata.csv",
+            "columns": [
+                "patient_id",
+                "split",
+                "slice_index",
+                "label"
+            ]
+        },
+        {
+            "method_folder": "E7_UNet",
+            "file": "/kaggle/working/module7/E7_UNet/E7_Input_Files.csv",
+            "filename": "E7_Input_Files.csv",
+            "columns": [
+                "filename",
+                "path",
+                "size_mb",
+                "source"
+            ]
+        },
+        {
+            "method_folder": "E7_Unet",
+            "file": "/kaggle/working/module7/E7_Unet/E7_Module5_Backup_Inventory.csv",
+            "filename": "E7_Module5_Backup_Inventory.csv",
+            "columns": [
+                "filename",
+                "relative_path",
+                "size_mb"
+            ]
+        },
+        {
+            "method_folder": "E7_Unet",
+            "file": "/kaggle/working/module7/E7_Unet/E7_Real_MRI_Samples.csv",
+            "filename": "E7_Real_MRI_Samples.csv",
+            "columns": [
+                "patient_id",
+                "slice_index",
+                "label",
+                "gt_pixels",
+                "pred_A_pixels",
+                "pred_B_pixels",
+                "max_probability_A",
+                "max_probability_B",
+                "dice_A",
+                "dice_B"
+            ]
+        },
+        {
+            "method_folder": "E7_Unet",
+            "file": "/kaggle/working/module7/E7_Unet/E7_Validation_Comparison.csv",
+            "filename": "E7_Validation_Comparison.csv",
+            "columns": [
+                "metric",
+                "E7A",
+                "E7B",
+                "difference_B_minus_A",
+                "better_branch"
+            ]
+        },
+        {
+            "method_folder": "E7_Unet",
+            "file": "/kaggle/working/module7/E7_Unet/E7_Validation_PerPatient.csv",
+            "filename": "E7_Validation_PerPatient.csv",
+            "columns": [
+                "method",
+                "branch",
+                "patient_id",
+                "split",
+                "slices",
+                "positive_slices",
+                "tp",
+                "fp",
+                "fn",
+                "tn",
+                "patient_dice",
+                "patient_iou",
+                "mean_slice_dice"
+            ]
+        },
+        {
+            "method_folder": "E7_Unet",
+            "file": "/kaggle/working/module7/E7_Unet/E7_Validation_PerSlice.csv",
+            "filename": "E7_Validation_PerSlice.csv",
+            "columns": [
+                "method",
+                "branch",
+                "patient_id",
+                "split",
+                "slice_index",
+                "label",
+                "threshold",
+                "max_probability",
+                "tp",
+                "fp",
+                "fn",
+                "tn",
+                "dice",
+                "iou",
+                "precision",
+                "recall",
+                "gt_pixels",
+                "pred_pixels",
+                "gt_positive",
+                "pred_positive",
+                "false_positive_slice",
+                "missed_positive_slice"
+            ]
+        },
+        {
+            "method_folder": "E7_Unet",
+            "file": "/kaggle/working/module7/E7_Unet/E7_Validation_Summary.csv",
+            "filename": "E7_Validation_Summary.csv",
+            "columns": [
+                "method",
+                "branch",
+                "split",
+                "patients",
+                "slices",
+                "positive_slices",
+                "negative_slices",
+                "threshold",
+                "mean_dice_all",
+                "mean_dice_positive",
+                "mean_iou_all",
+                "mean_iou_positive",
+                "mean_patient_dice",
+                "mean_patient_iou",
+                "global_dice",
+                "global_iou",
+                "global_precision",
+                "global_recall",
+                "negative_slice_fp_rate",
+                "positive_slice_miss_rate",
+                "false_positive_slices",
+                "missed_positive_slices"
+            ]
+        }
+    ],
+    "per_slice_audits": [
+        {
+            "method_folder": "E1_Otsu",
+            "file": "/kaggle/working/module7/E1_Otsu/E1_Validation_PerSlice.csv",
+            "branch": "single",
+            "rows": 7231,
+            "patients": 55,
+            "missing_slices": 0,
+            "extra_slices": 0,
+            "duplicates": 0,
+            "exact_slice_match": true,
+            "label_match": true,
+            "pixel_counts_available": true,
+            "dice_formula_match": true,
+            "iou_formula_match": true,
+            "gt_pixels_available": true,
+            "tn_available": true
+        },
+        {
+            "method_folder": "E2_Preprocessing_Otsu",
+            "file": "/kaggle/working/module7/E2_Preprocessing_Otsu/E2_Validation_PerSlice.csv",
+            "branch": "single",
+            "rows": 7231,
+            "patients": 55,
+            "missing_slices": 0,
+            "extra_slices": 0,
+            "duplicates": 0,
+            "exact_slice_match": true,
+            "label_match": true,
+            "pixel_counts_available": true,
+            "dice_formula_match": true,
+            "iou_formula_match": true,
+            "gt_pixels_available": true,
+            "tn_available": true
+        },
+        {
+            "method_folder": "E3_Watershed",
+            "file": "/kaggle/working/module7/E3_Watershed/E3_Validation_PerSlice.csv",
+            "branch": "single",
+            "rows": 7231,
+            "patients": 55,
+            "missing_slices": 0,
+            "extra_slices": 0,
+            "duplicates": 0,
+            "exact_slice_match": true,
+            "label_match": true,
+            "pixel_counts_available": true,
+            "dice_formula_match": true,
+            "iou_formula_match": true,
+            "gt_pixels_available": true,
+            "tn_available": true
+        },
+        {
+            "method_folder": "E4_Morphology_ROI",
+            "file": "/kaggle/working/module7/E4_Morphology_ROI/E4_Validation_PerSlice.csv",
+            "branch": "single",
+            "rows": 7231,
+            "patients": 55,
+            "missing_slices": 0,
+            "extra_slices": 0,
+            "duplicates": 0,
+            "exact_slice_match": true,
+            "label_match": true,
+            "pixel_counts_available": true,
+            "dice_formula_match": true,
+            "iou_formula_match": true,
+            "gt_pixels_available": true,
+            "tn_available": true
+        },
+        {
+            "method_folder": "E5_SVM_Morphology_ROI",
+            "file": "/kaggle/working/module7/E5_SVM_Morphology_ROI/E5_Validation_PerSlice.csv",
+            "branch": "single",
+            "rows": 7231,
+            "patients": 55,
+            "missing_slices": 0,
+            "extra_slices": 0,
+            "duplicates": 0,
+            "exact_slice_match": true,
+            "label_match": true,
+            "pixel_counts_available": true,
+            "dice_formula_match": true,
+            "iou_formula_match": true,
+            "gt_pixels_available": true,
+            "tn_available": true
+        },
+        {
+            "method_folder": "E6_CNN_Morphology_ROI",
+            "file": "/kaggle/working/module7/E6_CNN_Morphology_ROI/E6_Validation_PerSlice.csv",
+            "branch": "single",
+            "rows": 7231,
+            "patients": 55,
+            "missing_slices": 0,
+            "extra_slices": 0,
+            "duplicates": 0,
+            "exact_slice_match": true,
+            "label_match": true,
+            "pixel_counts_available": true,
+            "dice_formula_match": true,
+            "iou_formula_match": true,
+            "gt_pixels_available": true,
+            "tn_available": true
+        },
+        {
+            "method_folder": "E7_Unet",
+            "file": "/kaggle/working/module7/E7_Unet/E7_Validation_PerSlice.csv",
+            "branch": "A",
+            "rows": 7231,
+            "patients": 55,
+            "missing_slices": 0,
+            "extra_slices": 0,
+            "duplicates": 0,
+            "exact_slice_match": true,
+            "label_match": true,
+            "pixel_counts_available": true,
+            "dice_formula_match": true,
+            "iou_formula_match": true,
+            "gt_pixels_available": true,
+            "tn_available": true
+        },
+        {
+            "method_folder": "E7_Unet",
+            "file": "/kaggle/working/module7/E7_Unet/E7_Validation_PerSlice.csv",
+            "branch": "B",
+            "rows": 7231,
+            "patients": 55,
+            "missing_slices": 0,
+            "extra_slices": 0,
+            "duplicates": 0,
+            "exact_slice_match": true,
+            "label_match": true,
+            "pixel_counts_available": true,
+            "dice_formula_match": true,
+            "iou_formula_match": true,
+            "gt_pixels_available": true,
+            "tn_available": true
+        }
+    ],
+    "summary_files": [
+        "/kaggle/working/module7/E5_SVM_Morphology_ROI/E5_Threshold_Search.csv",
+        "/kaggle/working/module7/E6_CNN_Morphology_ROI/E6_Threshold_Search.csv",
+        "/kaggle/working/module7/E7_Unet/E7_Validation_Summary.csv"
+    ],
+    "evaluation_configs": [
+        {
+            "method_folder": "E1_Otsu",
+            "file": "/kaggle/working/module7/E1_Otsu/E1_Validation_Summary.json",
+            "metadata": {
+                "split": "validation",
+                "patients": 55,
+                "mean_dice_all": 0.2274275414489443,
+                "mean_dice_positive": 0.4571944821288063,
+                "mean_iou_positive": 0.37185946406525033,
+                "mean_patient_dice": 0.22107382243611082,
+                "global_dice": 0.20226259596478588,
+                "global_iou": 0.1125095331002102
+            }
+        },
+        {
+            "method_folder": "E2_Preprocessing_Otsu",
+            "file": "/kaggle/working/module7/E2_Preprocessing_Otsu/E2_Validation_Summary.json",
+            "metadata": {
+                "split": "validation",
+                "patients": 55,
+                "mean_dice_all": 0.15010242152784753,
+                "mean_dice_positive": 0.30174884905973465,
+                "mean_iou_positive": 0.1999902826285113,
+                "mean_patient_dice": 0.19315061375604345,
+                "global_dice": 0.19099242500515864,
+                "global_iou": 0.10557856564293452
+            }
+        },
+        {
+            "method_folder": "E3_Watershed",
+            "file": "/kaggle/working/module7/E3_Watershed/E3_Config.json",
+            "metadata": {
+                "evaluation_space": "original_240x240",
+                "split": "validation"
+            }
+        },
+        {
+            "method_folder": "E3_Watershed",
+            "file": "/kaggle/working/module7/E3_Watershed/E3_Validation_Summary.json",
+            "metadata": {
+                "split": "validation",
+                "patients": 55,
+                "mean_dice_all": 0.27490506763311906,
+                "mean_dice_positive": 0.5526379049360811,
+                "mean_iou_positive": 0.44711517781687254,
+                "mean_patient_dice": 0.393884027692243,
+                "global_dice": 0.41292868768950275,
+                "global_iou": 0.2601828188100452
+            }
+        },
+        {
+            "method_folder": "E4_Morphology_ROI",
+            "file": "/kaggle/working/module7/E4_Morphology_ROI/E4_Config.json",
+            "metadata": {
+                "roi": [
+                    20,
+                    222,
+                    13,
+                    215
+                ],
+                "evaluation_space": "original_240x240",
+                "split": "validation"
+            }
+        },
+        {
+            "method_folder": "E4_Morphology_ROI",
+            "file": "/kaggle/working/module7/E4_Morphology_ROI/E4_Validation_Summary.json",
+            "metadata": {
+                "split": "validation",
+                "patients": 55,
+                "mean_dice_all": 0.2939107957033474,
+                "mean_dice_positive": 0.5733302651462066,
+                "mean_iou_positive": 0.47053919986651244,
+                "mean_patient_dice": 0.4159361477326437,
+                "global_dice": 0.43660747096466224,
+                "global_iou": 0.27926925762787336
+            }
+        },
+        {
+            "method_folder": "E5_SVM_Morphology_ROI",
+            "file": "/kaggle/working/module7/E5_SVM_Morphology_ROI/E5_Classification_Summary.json",
+            "metadata": {
+                "threshold": 0.7586304260884691
+            }
+        },
+        {
+            "method_folder": "E5_SVM_Morphology_ROI",
+            "file": "/kaggle/working/module7/E5_SVM_Morphology_ROI/E5_Config.json",
+            "metadata": {
+                "hog_size": [
+                    64,
+                    64
+                ],
+                "train_split": "train",
+                "selection_split": "validation",
+                "threshold_selection": "mean_patient_dice",
+                "test_used": false,
+                "selected_threshold": 0.7586304260884691
+            }
+        },
+        {
+            "method_folder": "E5_SVM_Morphology_ROI",
+            "file": "/kaggle/working/module7/E5_SVM_Morphology_ROI/E5_Validation_Summary.json",
+            "metadata": {
+                "split": "validation",
+                "patients": 55,
+                "mean_dice_all": 0.7247230767927589,
+                "mean_dice_positive": 0.4930421374168585,
+                "mean_iou_positive": 0.41078012469625186,
+                "mean_patient_dice": 0.5807525660647991,
+                "global_dice": 0.640039701142977,
+                "global_iou": 0.4706311659839612
+            }
+        },
+        {
+            "method_folder": "E6_CNN_Morphology_ROI",
+            "file": "/kaggle/working/module7/E6_CNN_Morphology_ROI/E6_Classification_Summary.json",
+            "metadata": {
+                "threshold": 0.9915821075439453
+            }
+        },
+        {
+            "method_folder": "E6_CNN_Morphology_ROI",
+            "file": "/kaggle/working/module7/E6_CNN_Morphology_ROI/E6_Config.json",
+            "metadata": {
+                "image_size": 128,
+                "batch_size": 64,
+                "threshold_selection": "mean_patient_dice",
+                "train_split": "train",
+                "selection_split": "validation",
+                "test_used": false,
+                "selected_threshold": 0.9915821075439453
+            }
+        },
+        {
+            "method_folder": "E6_CNN_Morphology_ROI",
+            "file": "/kaggle/working/module7/E6_CNN_Morphology_ROI/E6_Validation_Summary.json",
+            "metadata": {
+                "split": "validation",
+                "patients": 55,
+                "mean_dice_all": 0.7580385780647685,
+                "mean_dice_positive": 0.5266547005800225,
+                "mean_iou_positive": 0.43912555108774126,
+                "mean_patient_dice": 0.63355665927264,
+                "global_dice": 0.6950850622080287,
+                "global_iou": 0.5326669517510256
+            }
+        },
+        {
+            "method_folder": "E7_UNet",
+            "file": "/kaggle/working/module7/E7_UNet/E7_Input_Audit.json",
+            "metadata": {
+                "test_used": false
+            }
+        },
+        {
+            "method_folder": "E7_Unet",
+            "file": "/kaggle/working/module7/E7_Unet/E7_Data_Compatibility_Audit.json",
+            "metadata": {
+                "current_split_valid": true,
+                "patient_counts": {
+                    "test": 55,
+                    "train": 258,
+                    "validation": 55
+                },
+                "test_inference_performed": false
+            }
+        },
+        {
+            "method_folder": "E7_Unet",
+            "file": "/kaggle/working/module7/E7_Unet/E7_Model_Restore_Audit.json",
+            "metadata": {
+                "input_size": [
+                    128,
+                    128
+                ],
+                "test_used": false,
+                "split_compatibility_verified": false
+            }
+        },
+        {
+            "method_folder": "E7_Unet",
+            "file": "/kaggle/working/module7/E7_Unet/E7_Provenance_Detailed_Audit.json",
+            "metadata": {
+                "test_used_for_inference": false
+            }
+        },
+        {
+            "method_folder": "E7_Unet",
+            "file": "/kaggle/working/module7/E7_Unet/E7_Real_Inference_Audit.json",
+            "metadata": {
+                "validation_patients": 55,
+                "branch_B_roi": [
+                    41,
+                    201,
+                    13,
+                    215
+                ],
+                "threshold": 0.5,
+                "test_used": false
+            }
+        },
+        {
+            "method_folder": "E7_Unet",
+            "file": "/kaggle/working/module7/E7_Unet/E7_Validation_Audit.json",
+            "metadata": {
+                "split": "validation",
+                "patients": 55,
+                "threshold": 0.5,
+                "batch_size": 8,
+                "per_patient_audit": "PASS",
+                "evaluation_space": "original_MRI_space",
+                "empty_mask_dice_convention": 1.0,
+                "test_used": false
+            }
+        }
+    ],
+    "evaluation_space_verified": false,
+    "ground_truth_pixel_identity_verified": false,
+    "patient_dice_definition_verified": false,
+    "training_performed": false,
+    "test_inference_performed": false
+}

@@ -1,0 +1,33 @@
+{
+    "source": "Module 3 - 3 splits",
+    "seed": 42,
+    "roi": [
+        20,
+        222,
+        13,
+        215
+    ],
+    "output_size": [
+        128,
+        128
+    ],
+    "brain_min_pixels": 500,
+    "percentile": [
+        1,
+        99
+    ],
+    "bilateral": {
+        "d": 5,
+        "sigma_color": 25,
+        "sigma_space": 3
+    },
+    "clahe": {
+        "clip_limit": 2.0,
+        "tile_grid": [
+            8,
+            8
+        ]
+    },
+    "image_interpolation": "INTER_LINEAR",
+    "mask_interpolation": "INTER_NEAREST"
+}

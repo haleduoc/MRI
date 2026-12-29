@@ -1,0 +1,71 @@
+{
+  "architecture": "UNet2D",
+  "seed": 42,
+  "input_channels": 1,
+  "output_channels": 1,
+  "input_shape": [
+    128,
+    128
+  ],
+  "base_channels": 32,
+  "encoder_channels": [
+    32,
+    64,
+    128,
+    256
+  ],
+  "bottleneck_channels": 512,
+  "decoder_channels": [
+    256,
+    128,
+    64,
+    32
+  ],
+  "normalization": "BatchNorm2d",
+  "activation": "ReLU",
+  "downsampling": "MaxPool2d",
+  "upsampling": "ConvTranspose2d",
+  "output": "logits",
+  "total_parameters": 7762465,
+  "trainable_parameters": 7762465,
+  "same_initial_weights": true,
+  "pretrained": false,
+  "model_source": "results/module5/src/unet2d.py",
+  "initial_checkpoint": "results/module5/checkpoints/unet_initial.pth",
+  "forward_test": {
+    "A": {
+      "device": "cpu",
+      "input_shape": [
+        16,
+        1,
+        128,
+        128
+      ],
+      "output_shape": [
+        16,
+        1,
+        128,
+        128
+      ],
+      "peak_memory_mib": 0.0,
+      "finite_output": true
+    },
+    "B": {
+      "device": "cpu",
+      "input_shape": [
+        16,
+        1,
+        128,
+        128
+      ],
+      "output_shape": [
+        16,
+        1,
+        128,
+        128
+      ],
+      "peak_memory_mib": 0.0,
+      "finite_output": true
+    }
+  }
+}

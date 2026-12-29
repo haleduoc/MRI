@@ -1,0 +1,16 @@
+{
+  "candidates": [
+    16,
+    32,
+    64,
+    128
+  ],
+  "warmup_steps": 3,
+  "measure_steps": 20,
+  "learning_rate": 0.0001,
+  "fastest_batch_size": 128,
+  "recommended_batch_size": 32,
+  "max_reserved_vram_pct": 75,
+  "amp": true,
+  "test_locked": true
+}

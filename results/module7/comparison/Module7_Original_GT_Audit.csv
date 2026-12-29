@@ -1,0 +1,9 @@
+method,patients,slices,original_gt_pixel_counts_match,original_evaluation_size_match,gt_hash_match
+E1,55,7231,True,True,
+E2,55,7231,True,True,
+E3,55,7231,True,True,
+E4,55,7231,True,True,
+E5,55,7231,True,True,
+E6,55,7231,True,True,
+E7A,55,7231,True,True,
+E7B,55,7231,True,True,

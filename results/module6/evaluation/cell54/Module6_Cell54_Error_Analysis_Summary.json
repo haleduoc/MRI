@@ -1,0 +1,608 @@
+{
+    "cell": "54",
+    "name": "Validation Error Analysis",
+    "validation_patients": 55,
+    "validation_slices": 7231,
+    "branches": {
+        "Branch_A": {
+            "branch": "Branch_A",
+            "patients": 55,
+            "slices": 7231,
+            "raw_Dice": 0.8785714883958559,
+            "raw_IoU": 0.7834395855863392,
+            "raw_Precision": 0.8955715741476862,
+            "raw_Recall": 0.8622047839515306,
+            "raw_TP": 1311235,
+            "raw_FP": 152897,
+            "raw_FN": 209558,
+            "raw_mean_slice_Dice": 0.8519273773754938,
+            "raw_complete_misses": 483,
+            "raw_false_positive_empty": 91,
+            "raw_true_negative_empty_slice": 3543,
+            "raw_false_positive_on_empty_GT": 91,
+            "raw_complete_tumor_miss": 483,
+            "raw_exact_match": 0,
+            "raw_over_segmentation_only": 226,
+            "raw_under_segmentation_only": 118,
+            "raw_mixed_FP_FN": 2770,
+            "post_Dice": 0.8785576503282438,
+            "post_IoU": 0.7834175787862798,
+            "post_Precision": 0.8956840282949131,
+            "post_Recall": 0.8620739311661745,
+            "post_TP": 1311036,
+            "post_FP": 152690,
+            "post_FN": 209757,
+            "post_mean_slice_Dice": 0.8528540271104149,
+            "post_complete_misses": 487,
+            "post_false_positive_empty": 84,
+            "post_true_negative_empty_slice": 3550,
+            "post_false_positive_on_empty_GT": 84,
+            "post_complete_tumor_miss": 487,
+            "post_exact_match": 0,
+            "post_over_segmentation_only": 226,
+            "post_under_segmentation_only": 116,
+            "post_mixed_FP_FN": 2768,
+            "post_minus_raw_Dice": -1.3838067612015337e-05
+        },
+        "Branch_B": {
+            "branch": "Branch_B",
+            "patients": 55,
+            "slices": 7231,
+            "raw_Dice": 0.8770066007740629,
+            "raw_IoU": 0.7809543683681227,
+            "raw_Precision": 0.9081258734183618,
+            "raw_Recall": 0.8479494290284905,
+            "raw_TP": 2297820,
+            "raw_FP": 232468,
+            "raw_FN": 412035,
+            "raw_mean_slice_Dice": 0.8512985612981792,
+            "raw_complete_misses": 424,
+            "raw_false_positive_empty": 141,
+            "raw_true_negative_empty_slice": 3493,
+            "raw_false_positive_on_empty_GT": 141,
+            "raw_complete_tumor_miss": 424,
+            "raw_exact_match": 0,
+            "raw_over_segmentation_only": 139,
+            "raw_under_segmentation_only": 132,
+            "raw_mixed_FP_FN": 2902,
+            "post_Dice": 0.8770220082675338,
+            "post_IoU": 0.7809788034354214,
+            "post_Precision": 0.9082554445707671,
+            "post_Recall": 0.8478652916853485,
+            "post_TP": 2297592,
+            "post_FP": 232084,
+            "post_FN": 412263,
+            "post_mean_slice_Dice": 0.8513111854981734,
+            "post_complete_misses": 425,
+            "post_false_positive_empty": 141,
+            "post_true_negative_empty_slice": 3493,
+            "post_false_positive_on_empty_GT": 141,
+            "post_complete_tumor_miss": 425,
+            "post_exact_match": 0,
+            "post_over_segmentation_only": 139,
+            "post_under_segmentation_only": 136,
+            "post_mixed_FP_FN": 2897,
+            "post_minus_raw_Dice": 1.5407493470953604e-05
+        }
+    },
+    "worst_patients": {
+        "Branch_A": [
+            "BraTS20_Training_302",
+            "BraTS20_Training_303",
+            "BraTS20_Training_151",
+            "BraTS20_Training_048",
+            "BraTS20_Training_288",
+            "BraTS20_Training_275",
+            "BraTS20_Training_082",
+            "BraTS20_Training_058",
+            "BraTS20_Training_136",
+            "BraTS20_Training_357"
+        ],
+        "Branch_B": [
+            "BraTS20_Training_302",
+            "BraTS20_Training_048",
+            "BraTS20_Training_082",
+            "BraTS20_Training_217",
+            "BraTS20_Training_275",
+            "BraTS20_Training_136",
+            "BraTS20_Training_177",
+            "BraTS20_Training_303",
+            "BraTS20_Training_058",
+            "BraTS20_Training_072"
+        ]
+    },
+    "worst_slices": {
+        "Branch_A": [
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 68,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 765,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 71,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 759,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 72,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 750,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 70,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 703,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 73,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 694,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 74,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 662,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 75,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 661,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 76,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 619,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 77,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 606,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 78,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 541,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 79,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 521,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 80,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 485,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 81,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 484,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_184",
+                "slice_index": 47,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 338,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 39,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 324,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_288",
+                "slice_index": 33,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 322,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_184",
+                "slice_index": 46,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 319,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 87,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 314,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_173",
+                "slice_index": 71,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 309,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_184",
+                "slice_index": 45,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 292,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 88,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 283,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_136",
+                "slice_index": 90,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 282,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_184",
+                "slice_index": 44,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 276,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_136",
+                "slice_index": 89,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 270,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_184",
+                "slice_index": 43,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 266,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_173",
+                "slice_index": 70,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 264,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 38,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 264,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_275",
+                "slice_index": 43,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 250,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_288",
+                "slice_index": 32,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 250,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 89,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 248,
+                "post_error_category": "complete_tumor_miss"
+            }
+        ],
+        "Branch_B": [
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 68,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 1368,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 71,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 1353,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 67,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 1339,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 72,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 1321,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 69,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 1280,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 73,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 1253,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 70,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 1249,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 75,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 1172,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 74,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 1170,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 76,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 1102,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_302",
+                "slice_index": 77,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 1072,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_173",
+                "slice_index": 72,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 657,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_288",
+                "slice_index": 33,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 570,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_184",
+                "slice_index": 46,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 565,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_173",
+                "slice_index": 71,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 554,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_184",
+                "slice_index": 45,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 520,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_143",
+                "slice_index": 55,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 487,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_184",
+                "slice_index": 44,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 484,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_136",
+                "slice_index": 89,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 483,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_184",
+                "slice_index": 43,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 475,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_173",
+                "slice_index": 70,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 466,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_303",
+                "slice_index": 92,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 442,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_184",
+                "slice_index": 42,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 434,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_288",
+                "slice_index": 32,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 433,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_136",
+                "slice_index": 88,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 431,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_275",
+                "slice_index": 42,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 420,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_275",
+                "slice_index": 41,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 401,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_184",
+                "slice_index": 41,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 399,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_173",
+                "slice_index": 69,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 393,
+                "post_error_category": "complete_tumor_miss"
+            },
+            {
+                "patient_id": "BraTS20_Training_143",
+                "slice_index": 54,
+                "post_Dice": 0.0,
+                "post_FP": 0,
+                "post_FN": 389,
+                "post_error_category": "complete_tumor_miss"
+            }
+        ]
+    },
+    "processing_seconds": 2.9644577503204346,
+    "restrictions": {
+        "training": false,
+        "inference": false,
+        "test_access": false,
+        "cache_modified": false,
+        "checkpoint_modified": false
+    }
+}

@@ -1,0 +1,7 @@
+{
+    "project": "MRI_Module5_6",
+    "pytorch_version": "2.2.2",
+    "epoch": 1,
+    "prediction": 1.0248908996582031,
+    "sha256": "031c0749711e48076ddf57c711555416b8fae65a3e6b3432005c0f1e10cba3d2"
+}

@@ -1,0 +1,133 @@
+{
+    "module": 6,
+    "status": "PASS",
+    "development_patients": 313,
+    "training_patients": 258,
+    "validation_patients": 55,
+    "development_slices": 41481,
+    "validation_slices": 7231,
+    "cache_arrays": {
+        "X_A": {
+            "shape": [
+                41481,
+                128,
+                128
+            ],
+            "dtype": "uint8",
+            "size_MB": 648.14
+        },
+        "Y_A": {
+            "shape": [
+                41481,
+                128,
+                128
+            ],
+            "dtype": "uint8",
+            "size_MB": 648.14
+        },
+        "X_B": {
+            "shape": [
+                41481,
+                128,
+                128
+            ],
+            "dtype": "uint8",
+            "size_MB": 648.14
+        },
+        "Y_B": {
+            "shape": [
+                41481,
+                128,
+                128
+            ],
+            "dtype": "uint8",
+            "size_MB": 648.14
+        }
+    },
+    "validation_predictions": {
+        "Branch_A_validation_probability.npy": {
+            "shape": [
+                7231,
+                128,
+                128
+            ],
+            "dtype": "float16",
+            "size_MB": 225.97
+        },
+        "Branch_A_validation_prediction.npy": {
+            "shape": [
+                7231,
+                128,
+                128
+            ],
+            "dtype": "uint8",
+            "size_MB": 112.98
+        },
+        "Branch_B_validation_probability.npy": {
+            "shape": [
+                7231,
+                128,
+                128
+            ],
+            "dtype": "float16",
+            "size_MB": 225.97
+        },
+        "Branch_B_validation_prediction.npy": {
+            "shape": [
+                7231,
+                128,
+                128
+            ],
+            "dtype": "uint8",
+            "size_MB": 112.98
+        }
+    },
+    "checkpoints": {
+        "best_unet_A.pth": {
+            "path": "/kaggle/working/module5_6/models/best_unet_A.pth",
+            "size_MB": 88.95,
+            "exists": true
+        },
+        "last_unet_A.pth": {
+            "path": "/kaggle/working/module5_6/models/last_unet_A.pth",
+            "size_MB": 88.95,
+            "exists": true
+        },
+        "best_unet_B.pth": {
+            "path": "/kaggle/working/module5_6/models/best_unet_B.pth",
+            "size_MB": 88.95,
+            "exists": true
+        },
+        "last_unet_B.pth": {
+            "path": "/kaggle/working/module5_6/models/last_unet_B.pth",
+            "size_MB": 88.95,
+            "exists": true
+        }
+    },
+    "branch_assessment": {
+        "Branch_A": {
+            "global_Dice": 0.8785576503282438,
+            "global_IoU": 0.7834175787862798,
+            "FP": 152690,
+            "FN": 209757,
+            "overall_validation_preference": true
+        },
+        "Branch_B": {
+            "global_Dice": 0.8770220082675338,
+            "global_IoU": 0.7809788034354214,
+            "FP": 232084,
+            "FN": 412263,
+            "overall_validation_preference": false
+        },
+        "conclusion": "Branch A performs better on aggregate validation metrics. Branch B has fewer complete tumor misses. Neither branch is declared an unconditional winner."
+    },
+    "artifact_count": 130,
+    "packaged_artifact_count": 115,
+    "restrictions": {
+        "training": false,
+        "inference": false,
+        "test_access": false,
+        "cache_modified": false,
+        "checkpoint_modified": false
+    }
+}

@@ -1,0 +1,9 @@
+method,slices,patients,pixel_counts_available,tn_available,evaluation_pixels,gt_pixels_total,gt_pixel_count_match_E7A,evaluation_size_match_E7A
+E1,7231,55,True,True,[57600],5345176,True,True
+E2,7231,55,True,True,[57600],5345176,True,True
+E3,7231,55,True,True,[57600],5345176,True,True
+E4,7231,55,True,True,[57600],5345176,True,True
+E5,7231,55,True,True,[57600],5345176,True,True
+E6,7231,55,True,True,[57600],5345176,True,True
+E7A,7231,55,True,True,[57600],5345176,True,True
+E7B,7231,55,True,True,[57600],5345176,True,True

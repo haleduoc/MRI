@@ -1,0 +1,19 @@
+{
+    "cell": "49",
+    "validation_patients": 55,
+    "validation_slices": 7231,
+    "original_WT_vs_SEG_Dice": 1.0,
+    "original_WT_vs_SEG_exact_slices": 7231,
+    "manifest_SEG_mismatches": 0,
+    "manifest_WT_mismatches": 0,
+    "original_sources_consistent": true,
+    "branch_A_vs_SEG_Dice": 0.024992084557637736,
+    "branch_B_vs_SEG_Dice": 0.02499911878761416,
+    "branch_A_vs_WT_Dice": 0.024992084557637736,
+    "branch_B_vs_WT_Dice": 0.02499911878761416,
+    "training": false,
+    "inference": false,
+    "test_access": false,
+    "cache_modified": false,
+    "checkpoint_modified": false
+}

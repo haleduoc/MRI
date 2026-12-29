@@ -3,3 +3,30 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 results/module1/Kết_quả_chuẩn_hoá_RAS/nifti
+
+# Local Python environments
+/venv*/
+
+# Dataset-derived previews and bundled template assets
+/png dataset/
+/ppt-master/
+
+# Duplicate or packaged experiment outputs
+/module7/
+/output module 5_6/
+/output Module*.zip
+/output module 5.zip
+
+# Large generated arrays, checkpoints, and archives; keep compact CSV/JSON/MD reports
+/results/**/cache/
+/results/**/predictions/
+/results/**/*.npy
+/results/**/*.npz
+/results/**/*.nii
+/results/**/*.gz
+/results/**/*.pth
+/results/**/*.joblib
+/results/**/*.zip
+/results/module7/**/*.pt
+/so_sanh/results/**/cache/
+/so_sanh/results/**/*.npy

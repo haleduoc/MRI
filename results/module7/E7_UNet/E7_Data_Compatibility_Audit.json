@@ -1,0 +1,99 @@
+{
+    "current_split_valid": true,
+    "patient_counts": {
+        "test": 55,
+        "train": 258,
+        "validation": 55
+    },
+    "slice_counts": {
+        "test": 7344,
+        "train": 34250,
+        "validation": 7231
+    },
+    "backup_files": 38,
+    "manifest_comparisons": [
+        {
+            "file": "/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/metadata/Cell18F2_Mask_Loss_Audit.csv",
+            "rows": 41481,
+            "patient_match": true,
+            "slice_match": true,
+            "label_match": null
+        },
+        {
+            "file": "/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/metadata/Cell18F5_Final_Label_Validation.csv",
+            "rows": 41481,
+            "patient_match": true,
+            "slice_match": true,
+            "label_match": null
+        },
+        {
+            "file": "/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/metadata/Cell18F_Mask_Validation.csv",
+            "rows": 41481,
+            "patient_match": true,
+            "slice_match": true,
+            "label_match": null
+        },
+        {
+            "file": "/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/metadata/branch_B_patch_report.csv",
+            "rows": 3,
+            "patient_match": false,
+            "slice_match": false,
+            "label_match": null
+        },
+        {
+            "file": "/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/metadata/empty_images_B_report.csv",
+            "rows": 3,
+            "patient_match": false,
+            "slice_match": false,
+            "label_match": null
+        },
+        {
+            "file": "/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/cache/development/manifest.csv",
+            "rows": 41481,
+            "patient_match": true,
+            "slice_match": true,
+            "label_match": true
+        },
+        {
+            "file": "/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/cache/test/manifest.csv",
+            "rows": 0,
+            "patient_match": false,
+            "slice_match": false,
+            "label_match": null
+        }
+    ],
+    "config_candidates": [
+        "/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/BACKUP_MANIFEST.json",
+        "/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/config/batch_benchmark_config.json",
+        "/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/config/dataloader_config.json",
+        "/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/config/module5_config.json",
+        "/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/config/training_config.json",
+        "/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/config/unet_config.json",
+        "/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/evaluation/Module5_Final_Summary.json",
+        "/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/evaluation/Module5_Training_Progress.json",
+        "/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/evaluation/Module5_Visualization_Summary.json",
+        "/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/metadata/cache_validation.json",
+        "/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/cache/development/cache_state.json",
+        "/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/cache/test/cache_state.json"
+    ],
+    "checkpoint_metadata": {
+        "A": {
+            "branch": "A",
+            "seed": 42,
+            "best_epoch": 16,
+            "threshold": 0.5,
+            "architecture": "UNet_32_64_128_256_512"
+        },
+        "B": {
+            "branch": "B",
+            "seed": 42,
+            "best_epoch": 15,
+            "threshold": 0.5,
+            "architecture": "UNet_32_64_128_256_512"
+        }
+    },
+    "checkpoint_training_provenance_verified": false,
+    "preprocessing_compatibility_verified": false,
+    "training_performed": false,
+    "test_inference_performed": false
+}

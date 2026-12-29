@@ -1,0 +1,71 @@
+{
+  "architecture": "UNet2D",
+  "seed": 42,
+  "input_channels": 1,
+  "output_channels": 1,
+  "input_shape": [
+    128,
+    128
+  ],
+  "base_channels": 32,
+  "encoder_channels": [
+    32,
+    64,
+    128,
+    256
+  ],
+  "bottleneck_channels": 512,
+  "decoder_channels": [
+    256,
+    128,
+    64,
+    32
+  ],
+  "normalization": "BatchNorm2d",
+  "activation": "ReLU",
+  "downsampling": "MaxPool2d",
+  "upsampling": "ConvTranspose2d",
+  "output": "logits",
+  "total_parameters": 7762465,
+  "trainable_parameters": 7762465,
+  "same_initial_weights": true,
+  "pretrained": false,
+  "model_source": "/kaggle/working/module5_6/src/unet2d.py",
+  "initial_checkpoint": "/kaggle/working/module5_6/checkpoints/unet_initial.pth",
+  "forward_test": {
+    "A": {
+      "device": "cuda:0",
+      "input_shape": [
+        16,
+        1,
+        128,
+        128
+      ],
+      "output_shape": [
+        16,
+        1,
+        128,
+        128
+      ],
+      "peak_memory_mib": 474.998046875,
+      "finite_output": true
+    },
+    "B": {
+      "device": "cuda:1",
+      "input_shape": [
+        16,
+        1,
+        128,
+        128
+      ],
+      "output_shape": [
+        16,
+        1,
+        128,
+        128
+      ],
+      "peak_memory_mib": 465.935546875,
+      "finite_output": true
+    }
+  }
+}

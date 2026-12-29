@@ -1,0 +1,3 @@
+method,metric,validation,test,test_minus_validation,difference_percentage_points,validation_source
+E7B,mean_patient_dice,0.82873,0.8149936936583106,-0.01373630634168932,-1.373630634168932,Previously reported validation values
+E7B,global_dice,0.855575,0.8319220285373864,-0.02365297146261358,-2.365297146261358,Previously reported validation values

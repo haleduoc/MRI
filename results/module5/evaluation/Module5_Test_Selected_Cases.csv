@@ -1,0 +1,6 @@
+cache_index,patient_id,slice_index,reasons
+42,BraTS20_Training_011,42,Branch A - Worst Dice; Branch B - Worst Dice
+4398,BraTS20_Training_224,105,Branch B - False Positive
+5568,BraTS20_Training_297,84,Branch A - Complete Miss; Branch B - Complete Miss
+6322,BraTS20_Training_336,32,Branch A - False Positive
+7039,BraTS20_Training_350,100,Branch A - Best Dice; Branch B - Best Dice

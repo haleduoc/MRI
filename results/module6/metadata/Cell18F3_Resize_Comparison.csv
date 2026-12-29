@@ -1,0 +1,4 @@
+method,positive_A,positive_B,pixels_A,pixels_B,A_B_disagreement
+nearest,20345,20399,8797822,15682755,54
+area_any,20486,20486,10212131,17505093,0
+adaptive_fallback,20486,20486,8797963,15682842,0

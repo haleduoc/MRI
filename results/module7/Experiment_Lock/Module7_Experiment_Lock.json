@@ -1,0 +1,127 @@
+{
+    "module": 7,
+    "lock_version": "1.0",
+    "created_at_utc": "2026-12-20T17:57:30.937541+00:00",
+    "status": "CONFIGURATION_LOCKED",
+    "seed": 42,
+    "dataset": {
+        "name": "BraTS2020",
+        "total_patients": 368,
+        "train_patients": 258,
+        "validation_patients": 55,
+        "test_patients": 55,
+        "train_slices": 34250,
+        "validation_slices": 7231,
+        "test_slices": 7344,
+        "split_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/metadata/module2/phan_chia_benh_nhan.csv",
+        "split_sha256": "9975bed30db7432c563e563729b30590cc5185d9caa8f7e1fe4a5bbf489173f3",
+        "manifest_path": "/kaggle/input/datasets/nnmmai22006/mri-module1-4-rutgon/metadata/module3/FullDataset_ValidSlices_3Splits.csv",
+        "manifest_sha256": "9421b912d8337d94aa877b2fecb0077bb734fc0fe10fed1f85a141cef33a1915"
+    },
+    "method_count": 7,
+    "experimental_variants": 8,
+    "methods": {
+        "E1": {
+            "name": "Otsu",
+            "family": "Traditional"
+        },
+        "E2": {
+            "name": "Preprocessing + Otsu",
+            "family": "Traditional"
+        },
+        "E3": {
+            "name": "Watershed",
+            "family": "Traditional"
+        },
+        "E4": {
+            "name": "Morphology ROI",
+            "family": "Traditional"
+        },
+        "E5": {
+            "name": "SVM + Morphology ROI",
+            "family": "Hybrid",
+            "threshold": 0.7586304260884691,
+            "feature_count": 1811
+        },
+        "E6": {
+            "name": "CNN + Morphology ROI",
+            "family": "Hybrid",
+            "threshold": 0.9915821075439453,
+            "best_epoch": 6
+        },
+        "E7A": {
+            "name": "U-Net A",
+            "family": "Deep Learning",
+            "threshold": 0.5,
+            "best_epoch": 16,
+            "postprocessing": false
+        },
+        "E7B": {
+            "name": "U-Net B",
+            "family": "Deep Learning",
+            "threshold": 0.5,
+            "best_epoch": 15,
+            "postprocessing": false
+        }
+    },
+    "selection": {
+        "selection_split": "validation",
+        "primary_metric": "mean_patient_dice",
+        "secondary_metric": "global_dice",
+        "selected_method": "E7B",
+        "validation_patient_dice": 0.8287302715512204,
+        "validation_global_dice": 0.8555748700960892,
+        "validation_global_iou": 0.7476023094389109
+    },
+    "evaluation": {
+        "image_shape": [
+            240,
+            240
+        ],
+        "empty_mask_dice": 1.0,
+        "patient_dice_definition": "Aggregate TP FP FN per patient, then average across patients",
+        "test_threshold_tuning_allowed": false,
+        "test_model_selection_allowed": false,
+        "test_retraining_allowed": false
+    },
+    "unet_checkpoints": [
+        {
+            "branch": "A",
+            "path": "/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/models/best_unet_A.pth",
+            "size_bytes": 93272243,
+            "sha256": "480c462742c7853cf8c9dfd8940093027edeec1aa97f3541ce371acf5e3da0fe"
+        },
+        {
+            "branch": "B",
+            "path": "/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/models/best_unet_B.pth",
+            "size_bytes": 93273011,
+            "sha256": "0a8dd2ba8b10fc4d4b027379a1c750cede6d2bfb87595460d2d2ae5b5cdb1d13"
+        }
+    ],
+    "hybrid_model_files": [
+        {
+            "method": "E6",
+            "relative_path": "E6_CNN_Morphology_ROI/E6_CNN_Best.pt",
+            "size_bytes": 1453019,
+            "sha256": "45fa436655942d126661115a84d8b4ed2fb046ca38f386b66b210c6cb72217c8"
+        },
+        {
+            "method": "E5",
+            "relative_path": "E5_SVM_Morphology_ROI/E5_SVM_Model.joblib",
+            "size_bytes": 59149,
+            "sha256": "f942a957308c45d6455b776853b408d3e1e8b1a451873ef42fe44628fc4d081e"
+        }
+    ],
+    "hybrid_model_files_available": true,
+    "source_history_sha256": "67fbeba44080405af490504d6ee73418437371cc6795c9f3aa1fcc2f86c29bdf",
+    "artifact_manifest_sha256": "d3f68c2d2f20c7c53bd1b27d07a7e9027b2ef74918c422517d1ee93fa2badb4f",
+    "locked_artifact_count": 110,
+    "limitations": {
+        "exact_gt_hash_identity_verified": false,
+        "method_geometry_source_review": "SKIPPED",
+        "original_unet_cache_comparison": "NOT AVAILABLE",
+        "module6_postprocessing_applied": false
+    },
+    "module7_test_inference_performed": false,
+    "test_execution_ready": false
+}

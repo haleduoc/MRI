@@ -1,0 +1,27 @@
+{
+    "module": "Module 6",
+    "stage": "Validation Visualization",
+    "validation_patients": 55,
+    "validation_slices": 7231,
+    "selected_samples": 4,
+    "branches": [
+        "Branch_A",
+        "Branch_B"
+    ],
+    "visualization_outputs": [
+        "Branch_A_Validation_Visualization.png",
+        "Branch_B_Validation_Visualization.png",
+        "Module6_Branch_AB_Visualization.png"
+    ],
+    "visualization_elements": [
+        "FLAIR",
+        "Ground Truth WT",
+        "Prediction",
+        "Overlay",
+        "Bounding Box",
+        "Centroid"
+    ],
+    "training_performed": false,
+    "test_accessed": false,
+    "checkpoint_modified": false
+}

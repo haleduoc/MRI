@@ -1,0 +1,993 @@
+
+============================================================
+SOURCE CELL 4
+============================================================
+
+# ==========================================
+# CELL 2 - KIEM TRA TAP CHIA DU LIEU
+# ==========================================
+
+import hashlib
+
+# 1. Khai bao duong dan
+
+BRATS_ROOT = Path(
+    "/kaggle/input/datasets/awsaf49/"
+    "brats20-dataset-training-validation"
+)
+
+RELEVANT CODE:
+...
+L17: )
+L18: 
+L19: WT_ROOT = GROUP_ROOT / "wt_masks"
+L20: 
+L21: SPLIT_CSV = (
+
+============================================================
+SOURCE CELL 5
+============================================================
+
+# ==========================================
+# CELL 3 - KIEM TRA FLAIR VA WT MASK
+# ==========================================
+
+from collections import defaultdict
+
+# 1. Tim kiem file NIfTI
+
+def index_nifti_files(root, modality):
+    index = defaultdict(list)
+
+    for path in root.rglob("*"):
+
+RELEVANT CODE:
+...
+L76: 
+L77: def load_patient(pid):
+L78:     flair_nii = nib.as_closest_canonical(
+L79:         nib.load(str(flair_index[pid][0]))
+L80:     )
+L81: 
+L82:     wt_nii = nib.as_closest_canonical(
+L83:         nib.load(str(wt_index[pid][0]))
+L84:     )
+L85: 
+L86:     flair = flair_nii.get_fdata(
+L87:         dtype=np.float32
+L88:     )
+L89: 
+L90:     wt = (
+L91:         wt_nii.get_fdata(dtype=np.float32) > 0
+L92:     ).astype(np.uint8)
+L93: 
+...
+L101: for pid in tqdm(patient_ids, desc="Geometry audit"):
+L102: 
+L103:     flair_nii = nib.as_closest_canonical(
+L104:         nib.load(str(flair_index[pid][0]))
+L105:     )
+L106: 
+L107:     wt_nii = nib.as_closest_canonical(
+L108:         nib.load(str(wt_index[pid][0]))
+L109:     )
+L110: 
+...
+L113:     )
+L114: 
+L115:     affine_match = np.allclose(
+L116:         flair_nii.affine,
+L117:         wt_nii.affine,
+L118:         atol=1e-4,
+L119:         rtol=0
+...
+L121: 
+L122:     flair_orientation = "".join(
+L123:         nib.aff2axcodes(flair_nii.affine)
+L124:     )
+L125: 
+L126:     wt_orientation = "".join(
+L127:         nib.aff2axcodes(wt_nii.affine)
+L128:     )
+L129: 
+...
+L141:         "wt_orientation": wt_orientation,
+L142:         "shape_match": shape_match,
+L143:         "affine_match": affine_match,
+L144:         "orientation_match": orientation_match,
+L145:         "status": (
+L146:             "PASS"
+L147:             if shape_match
+L148:             and affine_match
+L149:             and orientation_match
+L150:             else "FAIL"
+
+============================================================
+SOURCE CELL 6
+============================================================
+
+# ==========================================
+# CELL 4 - DONG BO TIEN XU LY MODULE 3
+# ==========================================
+
+# 1. Cau hinh ke thua Module 3
+
+ROI = (20, 222, 13, 215)
+
+OUT_SIZE = (128, 128)
+
+BRAIN_MIN_PX = 500
+
+
+RELEVANT CODE:
+...
+L109: 
+L110:     return {
+L111:         name: cv2.resize(
+L112:             img,
+L113:             OUT_SIZE,
+...
+L128:         mask = mask[x0:x1, y0:y1]
+L129: 
+L130:     mask = cv2.resize(
+L131:         mask,
+L132:         OUT_SIZE,
+L133:         interpolation=cv2.INTER_NEAREST
+L134:     )
+L135: 
+...
+L265:     },
+L266:     "image_interpolation": "INTER_LINEAR",
+L267:     "mask_interpolation": "INTER_NEAREST"
+L268: }
+L269: 
+
+============================================================
+SOURCE CELL 7
+============================================================
+
+# ==========================================
+# CELL 5 - E1: OTSU BASELINE
+# ==========================================
+
+from skimage.filters import threshold_otsu
+
+E1_DIR = OUTPUT_ROOT / "E1_Otsu"
+E1_DIR.mkdir(parents=True, exist_ok=True)
+
+
+# ==========================================
+# 1. HAM PHAN DOAN OTSU
+
+RELEVANT CODE:
+...
+L45: # ==========================================
+L46: 
+L47: def segmentation_metrics(gt, pred):
+L48: 
+L49:     gt = gt.astype(bool)
+L50:     pred = pred.astype(bool)
+L51: 
+L52:     tp = int(np.sum(gt & pred))
+L53:     fp = int(np.sum(~gt & pred))
+L54:     fn = int(np.sum(gt & ~pred))
+L55:     tn = int(np.sum(~gt & ~pred))
+L56: 
+L57:     dice_den = 2 * tp + fp + fn
+...
+L87:         "fn": fn,
+L88:         "tn": tn,
+L89:         "gt_pixels": int(gt.sum()),
+L90:         "pred_pixels": int(pred.sum())
+L91:     }
+...
+L229:         image = f_volume[:, :, slice_id]
+L230: 
+L231:         gt = w_volume[:, :, slice_id]
+L232: 
+L233:         # Kiem tra nhan Module 3
+...
+L244: 
+L245:         metrics = segmentation_metrics(
+L246:             gt,
+L247:             pred
+L248:         )
+...
+L293: ]
+L294: 
+L295: TP = int(df_e1_results["tp"].sum())
+L296: FP = int(df_e1_results["fp"].sum())
+L297: FN = int(df_e1_results["fn"].sum())
+L298: 
+L299: assert len(positive) == 3597
+
+============================================================
+SOURCE CELL 8
+============================================================
+
+# ==========================================
+# CELL 6 - E2: PREPROCESSING + OTSU
+# ==========================================
+
+assert (
+    E1_DIR / "E1_Validation_Summary.json"
+).exists(), "Chua hoan thanh E1"
+
+E2_DIR = OUTPUT_ROOT / "E2_Preprocessing_Otsu"
+
+E2_DIR.mkdir(parents=True, exist_ok=True)
+
+
+RELEVANT CODE:
+...
+L16: # ==========================================
+L17: 
+L18: def restore_roi_mask(mask, original_shape):
+L19: 
+L20:     x0, x1, y0, y1 = ROI
+L21: 
+L22:     restored_roi = cv2.resize(
+L23:         mask.astype(np.uint8),
+L24:         (y1 - y0, x1 - x0),
+L25:         interpolation=cv2.INTER_NEAREST
+L26:     )
+L27: 
+L28:     restored = np.zeros(
+L29:         original_shape,
+L30:         dtype=np.uint8
+L31:     )
+L32: 
+L33:     restored[x0:x1, y0:y1] = restored_roi
+L34: 
+L35:     return (restored > 0).astype(np.uint8)
+L36: 
+L37: 
+...
+L56:     ).astype(np.uint8)
+L57: 
+L58:     brain_small = cv2.resize(
+L59:         brain_roi,
+L60:         OUT_SIZE,
+L61:         interpolation=cv2.INTER_NEAREST
+L62:     ).astype(bool)
+L63: 
+...
+L91:     # Khoi phuc ve 240 x 240
+L92: 
+L93:     prediction = restore_roi_mask(
+L94:         pred_small,
+L95:         image.shape
+...
+L233:         image = f_volume[:, :, slice_id]
+L234: 
+L235:         gt = w_volume[:, :, slice_id]
+L236: 
+L237:         # Kiem tra nhan
+...
+L250: 
+L251:         metrics = segmentation_metrics(
+L252:             gt,
+L253:             pred
+L254:         )
+...
+L300:     negative = df[df["label"] == 0]
+L301: 
+L302:     TP = int(df["tp"].sum())
+L303:     FP = int(df["fp"].sum())
+L304:     FN = int(df["fn"].sum())
+L305: 
+L306:     patient_metrics = (
+
+============================================================
+SOURCE CELL 9
+============================================================
+
+# ==========================================
+# CELL 7 - E3: WATERSHED
+# ==========================================
+
+from skimage.segmentation import watershed
+from skimage.filters import sobel
+
+assert (
+    E2_DIR / "E2_Validation_Summary.json"
+).exists(), "Chua hoan thanh E2"
+
+E3_DIR = OUTPUT_ROOT / "E3_Watershed"
+
+RELEVANT CODE:
+...
+L54:     ).astype(np.uint8)
+L55: 
+L56:     brain_small = cv2.resize(
+L57:         brain_roi,
+L58:         OUT_SIZE,
+L59:         interpolation=cv2.INTER_NEAREST
+L60:     ).astype(bool)
+L61: 
+...
+L79:     if values.size == 0:
+L80: 
+L81:         prediction = restore_roi_mask(
+L82:             pred_small,
+L83:             image.shape
+...
+L149:     # Khoi phuc ve kich thuoc goc
+L150: 
+L151:     prediction = restore_roi_mask(
+L152:         pred_small,
+L153:         image.shape
+...
+L314:         image = f_volume[:, :, slice_id]
+L315: 
+L316:         gt = w_volume[:, :, slice_id]
+L317: 
+L318:         assert int(gt.sum()) == int(
+...
+L333: 
+L334:         metrics = segmentation_metrics(
+L335:             gt,
+L336:             pred
+L337:         )
+
+============================================================
+SOURCE CELL 11
+============================================================
+
+# ==========================================
+# CELL 9 - E5: SVM + MORPHOLOGY ROI
+# ==========================================
+
+from skimage.feature import hog
+
+from sklearn.svm import LinearSVC
+from sklearn.preprocessing import StandardScaler
+from sklearn.pipeline import Pipeline
+
+from sklearn.metrics import (
+    accuracy_score,
+
+RELEVANT CODE:
+...
+L84:     ).astype(np.uint8)
+L85: 
+L86:     brain_small = cv2.resize(
+L87:         brain_roi,
+L88:         (processed.shape[1], processed.shape[0]),
+L89:         interpolation=cv2.INTER_NEAREST
+L90:     ).astype(bool)
+L91: 
+...
+L109:     # --------------------------------------
+L110: 
+L111:     hog_image = cv2.resize(
+L112:         processed,
+L113:         E5_HOG_SIZE,
+...
+L292: 
+L293:             image = f_volume[:, :, slice_id]
+L294:             gt = w_volume[:, :, slice_id]
+L295: 
+L296:             assert int(gt.sum()) == int(
+...
+L549: 
+L550:     df.loc[rejected, "fn"] = (
+L551:         df.loc[rejected, "gt_pixels"]
+L552:     )
+L553: 
+L554:     df.loc[rejected, "tn"] = (
+L555:         240 * 240
+L556:         - df.loc[rejected, "gt_pixels"]
+L557:     )
+L558: 
+L559:     df.loc[rejected, "pred_pixels"] = 0
+L560: 
+L561:     tp = df["tp"].to_numpy(dtype=float)
+L562:     fp = df["fp"].to_numpy(dtype=float)
+L563:     fn = df["fn"].to_numpy(dtype=float)
+L564: 
+L565:     dice_den = 2 * tp + fp + fn
+...
+L637:     )
+L638: 
+L639:     TP = int(temp["tp"].sum())
+L640:     FP = int(temp["fp"].sum())
+L641:     FN = int(temp["fn"].sum())
+L642: 
+L643:     global_dice = (
+...
+L767: )
+L768: 
+L769: tn, fp, fn, tp = cm.ravel()
+L770: 
+L771: e5_classification_summary = {
+
+============================================================
+SOURCE CELL 12
+============================================================
+
+# ==========================================
+# CELL 9 - E5: SVM + MORPHOLOGY ROI
+# VERSION 2 - FIX FEATURE COUNT
+# ==========================================
+
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import cv2
+import json
+import joblib
+import time
+
+RELEVANT CODE:
+...
+L182:     ).astype(np.uint8)
+L183: 
+L184:     brain_small = cv2.resize(
+L185: 
+L186:         brain_roi,
+...
+L191:         ),
+L192: 
+L193:         interpolation=cv2.INTER_NEAREST
+L194: 
+L195:     ).astype(bool)
+...
+L218:     # --------------------------------------
+L219: 
+L220:     hog_image = cv2.resize(
+L221: 
+L222:         processed,
+...
+L483:             image = f_volume[:, :, slice_id]
+L484: 
+L485:             gt = w_volume[:, :, slice_id]
+L486: 
+L487:             assert int(gt.sum()) == int(
+...
+L839: 
+L840:     df.loc[rejected, "fn"] = (
+L841:         df.loc[rejected, "gt_pixels"]
+L842:     )
+L843: 
+...
+L846:         240 * 240
+L847: 
+L848:         - df.loc[rejected, "gt_pixels"]
+L849: 
+L850:     )
+...
+L859:         ] = 0
+L860: 
+L861:     tp = df["tp"].to_numpy(dtype=float)
+L862: 
+L863:     fp = df["fp"].to_numpy(dtype=float)
+L864: 
+L865:     fn = df["fn"].to_numpy(dtype=float)
+L866: 
+L867:     dice_den = 2 * tp + fp + fn
+...
+L1014:     )
+L1015: 
+L1016:     TP = int(temp["tp"].sum())
+L1017: 
+L1018:     FP = int(temp["fp"].sum())
+L1019: 
+L1020:     FN = int(temp["fn"].sum())
+L1021: 
+L1022:     global_dice = (
+...
+L1193: )
+L1194: 
+L1195: tn, fp, fn, tp = cm.ravel()
+L1196: 
+L1197: e5_classification_summary = {
+...
+L1523:     image = f_volume[:, :, int(row.slice_index)]
+L1524: 
+L1525:     gt = w_volume[:, :, int(row.slice_index)]
+L1526: 
+L1527:     pred, score, gate = segment_e5(image)
+L1528: 
+L1529:     metrics = segmentation_metrics(
+L1530:         gt,
+L1531:         pred
+L1532:     )
+
+============================================================
+SOURCE CELL 13
+============================================================
+
+# ==========================================
+# CELL 10 - E6: CNN + MORPHOLOGY ROI
+# ==========================================
+
+import os
+import gc
+import json
+import time
+import random
+import cv2
+import numpy as np
+import pandas as pd
+
+RELEVANT CODE:
+...
+L215:     ):
+L216: 
+L217:         processed = cv2.resize(
+L218: 
+L219:             processed,
+...
+L347:             image = f_volume[:, :, slice_id]
+L348: 
+L349:             gt = w_volume[:, :, slice_id]
+L350: 
+L351:             assert int(gt.sum()) == int(
+...
+L1258:     df.loc[rejected, "fn"] = (
+L1259: 
+L1260:         df.loc[rejected, "gt_pixels"]
+L1261:     )
+L1262: 
+...
+L1265:         240 * 240
+L1266: 
+L1267:         - df.loc[rejected, "gt_pixels"]
+L1268:     )
+L1269: 
+...
+L1280:         ] = 0
+L1281: 
+L1282:     tp = df["tp"].to_numpy(dtype=float)
+L1283: 
+L1284:     fp = df["fp"].to_numpy(dtype=float)
+L1285: 
+L1286:     fn = df["fn"].to_numpy(dtype=float)
+L1287: 
+L1288:     dice_den = 2 * tp + fp + fn
+...
+L1411:     )
+L1412: 
+L1413:     TP = int(temp["tp"].sum())
+L1414: 
+L1415:     FP = int(temp["fp"].sum())
+L1416: 
+L1417:     FN = int(temp["fn"].sum())
+L1418: 
+L1419:     global_dice = (
+...
+L1581: )
+L1582: 
+L1583: tn, fp, fn, tp = cm_e6.ravel()
+L1584: 
+L1585: e6_classification_summary = {
+...
+L1931:     ]
+L1932: 
+L1933:     gt = w_volume[
+L1934:         :, :, int(row.slice_index)
+L1935:     ]
+...
+L1956: 
+L1957:     metrics = segmentation_metrics(
+L1958:         gt,
+L1959:         pred
+L1960:     )
+
+============================================================
+SOURCE CELL 23
+============================================================
+
+# ============================================================
+# CELL 11E - EXACT UNET PREPROCESSING AND REAL MRI INFERENCE
+# ============================================================
+
+from pathlib import Path
+import hashlib
+import json
+import numpy as np
+import pandas as pd
+import nibabel as nib
+import cv2
+import torch
+
+RELEVANT CODE:
+...
+L27: WT_ROOT = Path(
+L28:     "/kaggle/input/datasets/nnmmai22006/"
+L29:     "mri-module1-4-rutgon/wt_masks"
+L30: )
+L31: 
+...
+L196: def e7_rotate180(image):
+L197: 
+L198:     return np.rot90(
+L199:         image, k=2, axes=(0, 1)
+L200:     ).copy()
+...
+L249:     normalized = e7_normalize_A(image)
+L250: 
+L251:     return cv2.resize(
+L252:         normalized,
+L253:         E7_SIZE,
+...
+L310:     filtered[~brain_roi] = 0
+L311: 
+L312:     return cv2.resize(
+L313:         filtered,
+L314:         E7_SIZE,
+...
+L320: # ============================================================
+L321: 
+L322: def e7_project_prediction(
+L323:     prediction, original_shape, branch
+L324: ):
+...
+L332:     if branch == "A":
+L333: 
+L334:         restored = cv2.resize(
+L335:             prediction,
+L336:             (w, h),
+L337:             interpolation=cv2.INTER_NEAREST
+L338:         )
+L339: 
+...
+L342:         x0, x1, y0, y1 = E7_ROI
+L343: 
+L344:         restored = np.zeros(
+L345:             (h, w), dtype=np.uint8
+L346:         )
+L347: 
+L348:         restored[x0:x1, y0:y1] = cv2.resize(
+L349:             prediction,
+L350:             (y1-y0, x1-x0),
+L351:             interpolation=cv2.INTER_NEAREST
+L352:         )
+L353: 
+...
+L356:         raise ValueError(branch)
+L357: 
+L358:     return e7_rotate180(restored)
+L359: 
+L360: # ============================================================
+...
+L425: # ============================================================
+L426: 
+L427: def e7_dice(gt, pred):
+L428: 
+L429:     gt = gt > 0
+L430:     pred = pred > 0
+L431: 
+...
+L436: 
+L437:     return float(
+L438:         2 * np.logical_and(gt, pred).sum()
+L439:         / denominator
+L440:     )
+...
+L458:     z = int(row.slice_index)
+L459: 
+L460:     flair_img = nib.load(
+L461:         str(E7_FLAIR_MAP[pid])
+L462:     )
+L463: 
+L464:     wt_img = nib.load(
+L465:         str(E7_WT_MAP[pid])
+L466:     )
+...
+L469: 
+L470:     assert np.allclose(
+L471:         flair_img.affine,
+L472:         wt_img.affine,
+L473:         atol=1e-5
+L474:     )
+L475: 
+L476:     raw = np.asarray(
+L477:         flair_img.dataobj[:, :, z],
+L478:         dtype=np.float32
+L479:     )
+L480: 
+L481:     gt = (
+L482:         np.asarray(
+L483:             wt_img.dataobj[:, :, z]
+L484:         ) > 0
+L485:     ).astype(np.uint8)
+...
+L496:     prob_B, pred_B = e7_predict(img_B, "B")
+L497: 
+L498:     full_A = e7_project_prediction(
+L499:         pred_A, raw.shape, "A"
+L500:     )
+L501: 
+L502:     full_B = e7_project_prediction(
+L503:         pred_B, raw.shape, "B"
+L504:     )
+L505: 
+L506:     dice_A = e7_dice(gt, full_A)
+L507:     dice_B = e7_dice(gt, full_B)
+L508: 
+L509:     sample_records.append({
+...
+L513:         "label": int(row.label),
+L514: 
+L515:         "gt_pixels": int(gt.sum()),
+L516: 
+L517:         "pred_A_pixels": int(full_A.sum()),
+...
+L528:     panels = [
+L529:         (raw, f"{pid}\nz={z}"),
+L530:         (gt, "Ground Truth"),
+L531:         (img_A, "Input A"),
+L532:         (img_B, "Input B"),
+
+============================================================
+SOURCE CELL 24
+============================================================
+
+# ============================================================
+# CELL 11F - E7 UNET FULL VALIDATION EVALUATION
+# ============================================================
+
+from pathlib import Path
+import json
+import time
+
+import cv2
+import nibabel as nib
+import numpy as np
+import pandas as pd
+
+RELEVANT CODE:
+...
+L135: # ============================================================
+L136: 
+L137: def e7_calculate_metrics(gt, pred):
+L138: 
+L139:     gt = gt.astype(bool)
+L140:     pred = pred.astype(bool)
+L141: 
+L142:     tp = int(
+L143:         np.logical_and(gt, pred).sum()
+L144:     )
+L145: 
+L146:     fp = int(
+L147:         np.logical_and(~gt, pred).sum()
+L148:     )
+L149: 
+L150:     fn = int(
+L151:         np.logical_and(gt, ~pred).sum()
+L152:     )
+L153: 
+L154:     tn = int(
+L155:         np.logical_and(~gt, ~pred).sum()
+L156:     )
+L157: 
+...
+L193:         "recall": float(recall),
+L194: 
+L195:         "gt_pixels": int(gt.sum()),
+L196:         "pred_pixels": int(pred.sum()),
+L197: 
+...
+L245:     # Read each MRI volume once
+L246: 
+L247:     flair_nii = nib.load(
+L248:         str(E7_FLAIR_MAP[pid])
+L249:     )
+L250: 
+L251:     wt_nii = nib.load(
+L252:         str(E7_WT_MAP[pid])
+L253:     )
+...
+L256: 
+L257:     assert np.allclose(
+L258:         flair_nii.affine,
+L259:         wt_nii.affine,
+L260:         atol=1e-5
+L261:     )
+L262: 
+L263:     flair_volume = np.asarray(
+L264:         flair_nii.dataobj,
+L265:         dtype=np.float32
+L266:     )
+L267: 
+L268:     wt_volume = (
+L269:         np.asarray(wt_nii.dataobj) > 0
+L270:     ).astype(np.uint8)
+L271: 
+...
+L285: 
+L286:         raw_images = []
+L287:         ground_truths = []
+L288: 
+L289:         images_A = []
+...
+L296:             raw = flair_volume[:, :, z]
+L297: 
+L298:             gt = wt_volume[:, :, z]
+L299: 
+L300:             assert int(gt.any()) == int(row.label)
+...
+L307: 
+L308:             raw_images.append(raw)
+L309:             ground_truths.append(gt)
+L310: 
+L311:             images_A.append(img_A)
+...
+L322:         )
+L323: 
+L324:         # Restore predictions to original space
+L325: 
+L326:         for i, row in enumerate(batch_rows):
+L327: 
+L328:             raw = raw_images[i]
+L329:             gt = ground_truths[i]
+L330: 
+L331:             for branch, probabilities, predictions in [
+...
+L337: 
+L338:                 full_prediction = (
+L339:                     e7_project_prediction(
+L340:                         predictions[i],
+L341:                         raw.shape,
+...
+L346:                 assert full_prediction.shape == gt.shape
+L347: 
+L348:                 metrics = e7_calculate_metrics(
+L349:                     gt,
+L350:                     full_prediction
+L351:                 )
+...
+L417: 
+L418:     del flair_volume
+L419:     del wt_volume
+L420: 
+L421: progress_bar.close()
+...
+L482: ):
+L483: 
+L484:     tp = int(group["tp"].sum())
+L485:     fp = int(group["fp"].sum())
+L486:     fn = int(group["fn"].sum())
+L487:     tn = int(group["tn"].sum())
+L488: 
+L489:     dice_den = 2 * tp + fp + fn
+...
+L574:     ]
+L575: 
+L576:     tp = int(group["tp"].sum())
+L577:     fp = int(group["fp"].sum())
+L578:     fn = int(group["fn"].sum())
+L579: 
+L580:     global_dice = (
+
+============================================================
+SOURCE CELL 25
+============================================================
+
+# ============================================================
+# CELL 12A - CROSS-METHOD COMPARABILITY AUDIT
+# ============================================================
+
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import json
+
+ROOT7 = Path("/kaggle/working/module7")
+
+COMPARE_DIR = ROOT7 / "Comparison"
+
+RELEVANT CODE:
+...
+L227:         if has_confusion:
+L228: 
+L229:             tp = group["tp"].to_numpy(
+L230:                 dtype=np.float64
+L231:             )
+L232: 
+L233:             fp = group["fp"].to_numpy(
+L234:                 dtype=np.float64
+L235:             )
+L236: 
+L237:             fn = group["fn"].to_numpy(
+L238:                 dtype=np.float64
+L239:             )
+...
+L330:             "iou_formula_match": iou_formula_match,
+L331: 
+L332:             "gt_pixels_available": (
+L333:                 "gt_pixels" in group.columns
+L334:             ),
+L335: 
+...
+L486:     "evaluation_space_verified": False,
+L487: 
+L488:     "ground_truth_pixel_identity_verified": False,
+L489: 
+L490:     "patient_dice_definition_verified": False,
+
+============================================================
+SOURCE CELL 26
+============================================================
+
+# ============================================================
+# CELL 12B - METRIC STANDARDIZATION AND COMPARISON
+# ============================================================
+
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import json
+import re
+
+ROOT7 = Path("/kaggle/working/module7")
+COMPARE_DIR = ROOT7 / "Comparison"
+
+RELEVANT CODE:
+...
+L66:     "fn": ["fn", "false_negative", "fn_pixels"],
+L67:     "tn": ["tn", "true_negative", "tn_pixels"],
+L68:     "gt_pixels": [
+L69:         "gt_pixels",
+L70:         "ground_truth_pixels",
+L71:         "mask_pixels",
+L72:         "wt_pixels"
+...
+L213:         assert np.equal(counts, np.floor(counts)).all()
+L214: 
+L215:         df["gt_pixels_recomputed"] = (
+L216:             df["tp"] + df["fn"]
+L217:         )
+...
+L222: 
+L223:         assert np.array_equal(
+L224:             (df["gt_pixels_recomputed"] > 0).astype(int),
+L225:             df["label"].astype(int)
+L226:         ), method
+...
+L228:     if has_counts and has_tn:
+L229: 
+L230:         tn = df["tn"].to_numpy(dtype=float)
+L231: 
+L232:         assert np.isfinite(tn).all()
+...
+L255:         "tn_available": has_tn,
+L256:         "evaluation_pixels": pixel_sizes,
+L257:         "gt_pixels_total": (
+L258:             int(df["gt_pixels_recomputed"].sum())
+L259:             if has_counts else None
+L260:         )
+...
+L267:         "| Pixel counts:", has_counts,
+L268:         "| Evaluation pixels:", pixel_sizes,
+L269:         "| GT pixels:", record["gt_pixels_total"]
+L270:     )
+L271: 
+...
+L282: 
+L283:     if (
+L284:         "gt_pixels_recomputed" in df.columns
+L285:         and "gt_pixels_recomputed" in ref_df.columns
+L286:     ):
+L287: 
+L288:         gt_equal = np.array_equal(
+L289:             df["gt_pixels_recomputed"].to_numpy(),
+L290:             ref_df["gt_pixels_recomputed"].to_numpy()
+L291:         )
+L292: 
+...
+L360:     df = df.copy()
+L361: 
+L362:     tp = df["tp"].to_numpy(dtype=np.float64)
+L363:     fp = df["fp"].to_numpy(dtype=np.float64)
+L364:     fn = df["fn"].to_numpy(dtype=np.float64)
+L365: 
+L366:     # Same formula for all methods
+...
+L630:     "same_gt_pixel_counts": same_gt_pixel_counts,
+L631: 
+L632:     "ground_truth_mask_identity_verified": False,
+L633: 
+L634:     "geometry_identity_verified": False,

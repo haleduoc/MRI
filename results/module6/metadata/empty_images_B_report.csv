@@ -1,0 +1,4 @@
+cache_index,patient_id,split,slice_index,brain_pixels_original,brain_pixels_roi,percentile_1,percentile_99,nonzero_normalized,nonzero_uint8,nonzero_filtered,nonzero_resized,WT_pixels_B
+17300,BraTS20_Training_153,train,9,1214,1214,3.0,3.0,0,0,0,0,0
+17301,BraTS20_Training_153,train,10,1403,1403,3.0,3.0,0,0,0,0,0
+38843,BraTS20_Training_343,train,3,574,574,0.5,0.5,0,0,0,0,0

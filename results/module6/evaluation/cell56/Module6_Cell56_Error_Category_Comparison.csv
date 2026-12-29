@@ -1,0 +1,13 @@
+branch,error_category,slice_count,percentage
+Branch_A,complete_tumor_miss,487,6.734891439634905
+Branch_A,false_positive_on_empty_GT,84,1.1616650532429817
+Branch_A,mixed_FP_FN,2768,38.27962937353063
+Branch_A,over_segmentation_only,226,3.1254321670584977
+Branch_A,true_negative_empty_slice,3550,49.09417784538792
+Branch_A,under_segmentation_only,116,1.6042041211450697
+Branch_B,complete_tumor_miss,425,5.877471995574609
+Branch_B,false_positive_on_empty_GT,141,1.9499377679435763
+Branch_B,mixed_FP_FN,2897,40.06361499101093
+Branch_B,over_segmentation_only,139,1.922279076199696
+Branch_B,true_negative_empty_slice,3493,48.30590513068732
+Branch_B,under_segmentation_only,136,1.880791038583875

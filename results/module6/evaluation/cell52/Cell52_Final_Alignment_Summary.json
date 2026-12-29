@@ -1,0 +1,61 @@
+{
+    "cell": "52",
+    "validation_patients": 55,
+    "validation_slices": 7231,
+    "geometry_failures": 0,
+    "image_alignment": {
+        "X_A": {
+            "exact_slices": 7231,
+            "total_slices": 7231,
+            "MAE": 0.0,
+            "exact_match_rate": 1.0
+        },
+        "X_B": {
+            "exact_slices": 7231,
+            "total_slices": 7231,
+            "MAE": 0.0,
+            "exact_match_rate": 1.0
+        }
+    },
+    "mask_alignment": {
+        "A_nearest": {
+            "global_Dice": 0.999989150279479,
+            "exact_slices": 7198,
+            "total_slices": 7231,
+            "exact_match_rate": 0.9954363158622597,
+            "reference_pixels": 1520793,
+            "candidate_pixels": 1520760
+        },
+        "A_area": {
+            "global_Dice": 0.9427674125158549,
+            "exact_slices": 3640,
+            "total_slices": 7231,
+            "exact_match_rate": 0.5033881897386253,
+            "reference_pixels": 1520793,
+            "candidate_pixels": 1518472
+        },
+        "B_nearest": {
+            "global_Dice": 0.999996494265079,
+            "exact_slices": 7212,
+            "total_slices": 7231,
+            "exact_match_rate": 0.9973724242843314,
+            "reference_pixels": 2709855,
+            "candidate_pixels": 2709836
+        },
+        "B_area": {
+            "global_Dice": 0.9563368497910778,
+            "exact_slices": 3644,
+            "total_slices": 7231,
+            "exact_match_rate": 0.5039413635735029,
+            "reference_pixels": 2709855,
+            "candidate_pixels": 2708192
+        }
+    },
+    "image_alignment_pass": true,
+    "mask_alignment_pass": false,
+    "overall_status": "REVIEW",
+    "training_performed": false,
+    "test_accessed": false,
+    "cache_modified": false,
+    "checkpoint_modified": false
+}

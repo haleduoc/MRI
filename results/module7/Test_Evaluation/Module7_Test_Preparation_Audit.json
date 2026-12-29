@@ -1,0 +1,28 @@
+{
+    "experiment_lock_verified": true,
+    "locked_artifacts_verified": 110,
+    "checkpoint_hashes_verified": true,
+    "split_hash_verified": true,
+    "manifest_hash_verified": true,
+    "test_patients": 55,
+    "test_slices": 7344,
+    "positive_slices": 3853,
+    "negative_slices": 3491,
+    "patient_leakage": false,
+    "missing_flair": [],
+    "missing_wt": [],
+    "thresholds": {
+        "E5": 0.7586304260884691,
+        "E6": 0.9915821075439453,
+        "E7A": 0.5,
+        "E7B": 0.5
+    },
+    "selected_method": "E7B",
+    "functions_found": 31,
+    "model_objects_found": 16,
+    "test_data_ready": true,
+    "execution_functions_reviewed": false,
+    "training_performed": false,
+    "test_inference_performed": false,
+    "elapsed_seconds": 4.139352560043335
+}

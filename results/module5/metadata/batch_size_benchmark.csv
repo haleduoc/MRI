@@ -1,0 +1,3 @@
+branch,batch_size,status,reason
+A,,SKIPPED_CPU,GPU batch-size benchmark uses CUDA-only timing and VRAM metrics
+B,,SKIPPED_CPU,GPU batch-size benchmark uses CUDA-only timing and VRAM metrics

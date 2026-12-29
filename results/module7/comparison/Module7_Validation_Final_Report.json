@@ -1,0 +1,29 @@
+{
+    "module": 7,
+    "split": "validation",
+    "patients": 55,
+    "slices": 7231,
+    "methods": 7,
+    "experimental_variants": 8,
+    "evaluation_shape": [
+        240,
+        240
+    ],
+    "primary_metric": "mean_patient_dice",
+    "secondary_ranking_metric": "global_dice",
+    "best_validation_method": "E7B",
+    "best_patient_dice": 0.8287302715512204,
+    "best_global_dice": 0.8555748700960892,
+    "best_global_iou": 0.7476023094389109,
+    "numeric_comparability": "PASS",
+    "original_gt_pixel_counts": "PASS",
+    "original_flair_wt_geometry": "PASS",
+    "exact_gt_hash_identity_verified": false,
+    "method_geometry_source_review": "SKIPPED",
+    "original_unet_cache_comparison": "NOT AVAILABLE",
+    "module6_postprocessing_applied": false,
+    "ranking_status": "VALIDATION_RANKING_WITH_LIMITATIONS",
+    "configuration_locked": false,
+    "training_performed": false,
+    "test_inference_performed": false
+}

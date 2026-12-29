@@ -1,0 +1,61 @@
+{
+  "loss": "BCEPlusDice",
+  "bce_weight": 1.0,
+  "dice_weight": 1.0,
+  "dice_smooth": 1e-06,
+  "dice_reduction": "per_slice_mean",
+  "optimizer": "Adam",
+  "learning_rate": 0.0001,
+  "batch_size": 16,
+  "amp": true,
+  "amp_dtype": "float16",
+  "amp_initial_scale": 1024.0,
+  "seed": 42,
+  "test_locked": true,
+  "benchmark": {
+    "A": {
+      "device": "cuda:0",
+      "batch_size": 16,
+      "amp": true,
+      "losses": [
+        1.9047889709472656,
+        1.9069445133209229,
+        1.8833913803100586,
+        1.864866018295288,
+        1.8465375900268555
+      ],
+      "mean_step_seconds": 0.06036391899993987,
+      "samples_per_second": 265.0589998972058,
+      "peak_allocated_mib": 527.427734375,
+      "peak_reserved_mib": 626.0,
+      "finite_gradients": true,
+      "skipped_steps": 0,
+      "weights_updated": true
+    },
+    "B": {
+      "device": "cuda:1",
+      "batch_size": 16,
+      "amp": true,
+      "losses": [
+        1.9265599250793457,
+        1.9265507459640503,
+        1.8999974727630615,
+        1.8785511255264282,
+        1.846941351890564
+      ],
+      "mean_step_seconds": 0.06133828449998191,
+      "samples_per_second": 260.848508079888,
+      "peak_allocated_mib": 517.740234375,
+      "peak_reserved_mib": 618.0,
+      "finite_gradients": true,
+      "skipped_steps": 0,
+      "weights_updated": true
+    }
+  },
+  "loss_unit_tests": {
+    "Perfect prediction": 2.012845445875655e-10,
+    "Wrong prediction": 21.0,
+    "Empty GT and correct background": 0.0015308260917663574,
+    "Empty GT and false positive": 21.0
+  }
+}

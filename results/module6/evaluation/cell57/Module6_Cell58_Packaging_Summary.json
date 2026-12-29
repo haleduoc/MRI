@@ -1,0 +1,35 @@
+{
+    "module": 6,
+    "status": "PACKAGING_COMPLETED",
+    "packages": [
+        {
+            "filename": "Module6_Checkpoints.zip",
+            "files": 4,
+            "size_MB": 328.51,
+            "integrity": "PASS"
+        },
+        {
+            "filename": "Module6_Development_Cache.zip",
+            "files": 5,
+            "size_MB": 352.6,
+            "integrity": "PASS"
+        },
+        {
+            "filename": "Module6_Validation_Artifacts.zip",
+            "files": 6,
+            "size_MB": 140.65,
+            "integrity": "PASS"
+        },
+        {
+            "filename": "Module6_Final_Handover.zip",
+            "files": 117,
+            "size_MB": 7.2,
+            "integrity": "PASS"
+        }
+    ],
+    "source_data_modified": false,
+    "checkpoints_modified": false,
+    "training": false,
+    "inference": false,
+    "test_access": false
+}

@@ -1,0 +1,79 @@
+{
+    "method": "E7_UNet",
+    "architecture": "UNet_32_64_128_256_512",
+    "device": "cpu",
+    "input_size": [
+        128,
+        128
+    ],
+    "parameter_count": 7762465,
+    "state_tensor_count": 118,
+    "branch_A": {
+        "branch": "A",
+        "checkpoint_path": "/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/models/best_unet_A.pth",
+        "architecture": "UNet_32_64_128_256_512",
+        "best_epoch": 16,
+        "best_val_loss": 0.1581705715666734,
+        "strict_load": true,
+        "parameters": 7762465
+    },
+    "branch_B": {
+        "branch": "B",
+        "checkpoint_path": "/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/models/best_unet_B.pth",
+        "architecture": "UNet_32_64_128_256_512",
+        "best_epoch": 15,
+        "best_val_loss": 0.17595760078777836,
+        "strict_load": true,
+        "parameters": 7762465
+    },
+    "forward_A": {
+        "branch": "A",
+        "input_shape": [
+            2,
+            1,
+            128,
+            128
+        ],
+        "output_shape": [
+            2,
+            1,
+            128,
+            128
+        ],
+        "probability_min": 6.163272670001163e-10,
+        "probability_max": 2.1770169041701593e-05,
+        "finite_output": true,
+        "inference_seconds": 0.2401,
+        "status": "PASS"
+    },
+    "forward_B": {
+        "branch": "B",
+        "input_shape": [
+            2,
+            1,
+            128,
+            128
+        ],
+        "output_shape": [
+            2,
+            1,
+            128,
+            128
+        ],
+        "probability_min": 1.2392558090823513e-09,
+        "probability_max": 0.00028479666798375547,
+        "finite_output": true,
+        "inference_seconds": 0.1314,
+        "status": "PASS"
+    },
+    "checkpoint_sha256": {
+        "A": "480c462742c7853cf8c9dfd8940093027edeec1aa97f3541ce371acf5e3da0fe",
+        "B": "0a8dd2ba8b10fc4d4b027379a1c750cede6d2bfb87595460d2d2ae5b5cdb1d13"
+    },
+    "checkpoint_unchanged": true,
+    "training_performed": false,
+    "test_used": false,
+    "split_compatibility_verified": false,
+    "preprocessing_compatibility_verified": false,
+    "status": "PASS"
+}

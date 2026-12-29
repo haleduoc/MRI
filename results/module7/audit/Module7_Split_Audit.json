@@ -1,0 +1,29 @@
+{
+    "seed": 42,
+    "checks": {
+        "total_patients_368": true,
+        "unique_patient_ids": true,
+        "seed_42": true,
+        "correct_patient_counts": true,
+        "total_valid_slices_48825": true,
+        "correct_slice_counts": true,
+        "no_duplicate_slices": true,
+        "train_val_no_overlap": true,
+        "train_test_no_overlap": true,
+        "val_test_no_overlap": true,
+        "patient_ids_match": true,
+        "slice_split_matches_patient_split": true
+    },
+    "patient_counts": {
+        "train": 258,
+        "validation": 55,
+        "test": 55
+    },
+    "slice_counts": {
+        "train": 34250,
+        "validation": 7231,
+        "test": 7344
+    },
+    "split_csv_sha256": "9975bed30db7432c563e563729b30590cc5185d9caa8f7e1fe4a5bbf489173f3",
+    "valid_csv_sha256": "9421b912d8337d94aa877b2fecb0077bb734fc0fe10fed1f85a141cef33a1915"
+}

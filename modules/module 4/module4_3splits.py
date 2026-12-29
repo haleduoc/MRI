@@ -1,3 +1,5 @@
+"""Bản script đồng bộ; notebook buoi4_module3_4.ipynb là nơi sửa chính cho quy trình 3 tập."""
+
 from __future__ import annotations
 
 import random
@@ -226,6 +228,7 @@ def run_module4_3splits(cache_dir: Path = CACHE_DIR, out_dir: Path = OUT_DIR) ->
             "Tau_Val": tau_star,
             "Val_AUC": val_met["Slice_AUC"],
             "Val_F1": val_met["Slice_F1"],
+            "Da_xem_test": "có",
             "Test_AUC": test_met["Slice_AUC"],
             "Test_F1": test_met["Slice_F1"],
             "Test_Prec": test_met["Slice_Prec"],
@@ -237,6 +240,8 @@ def run_module4_3splits(cache_dir: Path = CACHE_DIR, out_dir: Path = OUT_DIR) ->
             saved_models[exp_name] = (model, tau_star)
 
     df_results = pd.DataFrame(results)
+    selected_by_val = df_results.loc[df_results["Val_F1"].idxmax(), "Mo_hinh"]
+    print(f"Chọn mô hình theo Val_F1: {selected_by_val}; test đã được chấm cho mọi mô hình.")
     df_results.to_csv(out_dir / "Module4_7Models_TestResults.csv", index=False)
 
     cross_rows = []
@@ -251,6 +256,7 @@ def run_module4_3splits(cache_dir: Path = CACHE_DIR, out_dir: Path = OUT_DIR) ->
                 "Mo_hinh_da_train": m_name,
                 "Tham_so_loc_Tap_Test": tv,
                 "Tau_khoa": tau_m,
+                "Da_xem_test": "có",
                 "Test_AUC": met["Slice_AUC"],
                 "Test_F1": met["Slice_F1"],
                 "Test_Prec": met["Slice_Prec"],

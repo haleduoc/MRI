@@ -1,0 +1,104 @@
+{
+  "cell": "42",
+  "status": "PASS",
+  "dataset": "BraTS2020",
+  "development_patients": 313,
+  "development_slices": 41481,
+  "train_slices": 34250,
+  "validation_slices": 7231,
+  "train_patients": 258,
+  "validation_patients": 55,
+  "arrays": {
+    "X_A": {
+      "shape": [
+        41481,
+        128,
+        128
+      ],
+      "dtype": "uint8",
+      "empty_slices": 3,
+      "positive_slices": null
+    },
+    "Y_A": {
+      "shape": [
+        41481,
+        128,
+        128
+      ],
+      "dtype": "uint8",
+      "empty_slices": 20995,
+      "positive_slices": 20486
+    },
+    "X_B": {
+      "shape": [
+        41481,
+        128,
+        128
+      ],
+      "dtype": "uint8",
+      "empty_slices": 0,
+      "positive_slices": null
+    },
+    "Y_B": {
+      "shape": [
+        41481,
+        128,
+        128
+      ],
+      "dtype": "uint8",
+      "empty_slices": 20995,
+      "positive_slices": 20486
+    }
+  },
+  "branch_A_empty_indices": [
+    17300,
+    17301,
+    38843
+  ],
+  "branch_B_empty_indices": [],
+  "mask_binary": true,
+  "mask_label_mismatches": {
+    "Y_A": 0,
+    "Y_B": 0
+  },
+  "mask_pixelwise_equal": false,
+  "different_mask_pixels": 11472819,
+  "different_mask_slices": 20486,
+  "branch_B_fallback_indices": [
+    17300,
+    17301,
+    38843
+  ],
+  "branch_B_correction": "PASS",
+  "original_X_B_backup": "PASS",
+  "checkpoints": [
+    {
+      "name": "best_unet_A.pth",
+      "size": 93272243,
+      "source_comparison": "MATCH",
+      "sha256": "480c462742c7853cf8c9dfd8940093027edeec1aa97f3541ce371acf5e3da0fe"
+    },
+    {
+      "name": "last_unet_A.pth",
+      "size": 93273907,
+      "source_comparison": "MATCH",
+      "sha256": "f015ec45ddac6bd11836e55b03fe1a0965686ddec34c4bd6b90cdbbff5afb092"
+    },
+    {
+      "name": "best_unet_B.pth",
+      "size": 93273011,
+      "source_comparison": "MATCH",
+      "sha256": "0a8dd2ba8b10fc4d4b027379a1c750cede6d2bfb87595460d2d2ae5b5cdb1d13"
+    },
+    {
+      "name": "last_unet_B.pth",
+      "size": 93273587,
+      "source_comparison": "MATCH",
+      "sha256": "63ee7aaf1510a6434f08f8e9e6ec0dbc43b39e938fb74053026abce13b36a8b1"
+    }
+  ],
+  "training": false,
+  "inference": false,
+  "test_access": false,
+  "checkpoint_modification": false
+}

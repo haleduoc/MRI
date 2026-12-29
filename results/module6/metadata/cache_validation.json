@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "patients": 313,
+  "slices": 41481,
+  "positive_A": 20486,
+  "positive_B": 20486,
+  "label_mismatch": 0,
+  "empty_A": 3,
+  "empty_B": 3,
+  "verified_samples": 20
+}

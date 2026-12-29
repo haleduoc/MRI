@@ -1,0 +1,27 @@
+{
+    "backup_hashes_verified": true,
+    "training_records_match": true,
+    "development_manifest_match": true,
+    "validation_patients": 55,
+    "validation_slices": 7231,
+    "preprocessing_source": "Module6_Cell52",
+    "orientation": "rotate180",
+    "branch_A": "Nonzero MinMax + Resize",
+    "branch_B": "Rotate180 + Fixed ROI + Whole Brain P1-P99 + Bilateral + Resize",
+    "branch_B_roi": [
+        41,
+        201,
+        13,
+        215
+    ],
+    "threshold": 0.5,
+    "sample_count": 5,
+    "geometry_check": "PASS",
+    "label_check": "PASS",
+    "real_inference": "PASS",
+    "original_cache_exact_match_verified_here": false,
+    "module6_postprocessing_applied": false,
+    "training_performed": false,
+    "test_used": false,
+    "status": "SMOKE_TEST_PASS"
+}

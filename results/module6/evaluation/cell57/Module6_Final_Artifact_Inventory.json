@@ -1,0 +1,782 @@
+[
+    {
+        "relative_path": "logs/history_unet_B.csv",
+        "size_bytes": 2670,
+        "size_MB": 0.003,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "logs/history_unet_A.csv",
+        "size_bytes": 2939,
+        "size_MB": 0.003,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module6_Cell49_PerSlice_Source_Audit.csv",
+        "size_bytes": 548963,
+        "size_MB": 0.524,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module6_Final_Localization_Comparison.csv",
+        "size_bytes": 159,
+        "size_MB": 0.0,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module5_Test_PerSlice.csv",
+        "size_bytes": 832363,
+        "size_MB": 0.794,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module6_Cell48_Alignment_Summary.json",
+        "size_bytes": 561,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module5_Visualization_Summary.json",
+        "size_bytes": 491,
+        "size_MB": 0.0,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module5_Test_PerPatient.csv",
+        "size_bytes": 9672,
+        "size_MB": 0.009,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module6_Cell48_PerSlice_Alignment.csv",
+        "size_bytes": 681485,
+        "size_MB": 0.65,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module5_Final_Report.md",
+        "size_bytes": 4435,
+        "size_MB": 0.004,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module6_Final_Evaluation_Summary.json",
+        "size_bytes": 3413,
+        "size_MB": 0.003,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module6_Final_Evaluation_Report.md",
+        "size_bytes": 3231,
+        "size_MB": 0.003,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module6_Cell49_SEG_WT_Comparison.csv",
+        "size_bytes": 781,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module5_Final_Error_Summary.csv",
+        "size_bytes": 242,
+        "size_MB": 0.0,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module6_Final_PerSlice_Metrics.csv",
+        "size_bytes": 2371437,
+        "size_MB": 2.262,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module6_Cell42_Development_Audit.json",
+        "size_bytes": 2227,
+        "size_MB": 0.002,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module6_Cell50_Orientation_Comparison.csv",
+        "size_bytes": 2567,
+        "size_MB": 0.002,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module5_Training_Progress.json",
+        "size_bytes": 183,
+        "size_MB": 0.0,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module5_Training_Summary.csv",
+        "size_bytes": 280,
+        "size_MB": 0.0,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module5_Test_Summary.csv",
+        "size_bytes": 720,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module5_Test_Selected_Cases.csv",
+        "size_bytes": 379,
+        "size_MB": 0.0,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module6_Final_PerPatient_Comparison.csv",
+        "size_bytes": 24349,
+        "size_MB": 0.023,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module6_Cell51_Image_Alignment.json",
+        "size_bytes": 426,
+        "size_MB": 0.0,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module6_Cell49_Geometry_Audit.csv",
+        "size_bytes": 2330,
+        "size_MB": 0.002,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module6_Cell48_Alignment_Comparison.csv",
+        "size_bytes": 502,
+        "size_MB": 0.0,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module5_Final_Summary.json",
+        "size_bytes": 1013,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module5_Test_Error_Analysis.csv",
+        "size_bytes": 902511,
+        "size_MB": 0.861,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module6_Cell51_Image_Alignment.csv",
+        "size_bytes": 1053,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module6_Cell49_Source_Audit.json",
+        "size_bytes": 603,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module6_Cell48_Source_Geometry.csv",
+        "size_bytes": 3740,
+        "size_MB": 0.004,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module5_Final_Comparison.csv",
+        "size_bytes": 531,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module6_Final_Global_Comparison.csv",
+        "size_bytes": 994,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/Module6_Cell50_Orientation_Summary.json",
+        "size_bytes": 513,
+        "size_MB": 0.0,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "models/last_unet_A.pth",
+        "size_bytes": 93273907,
+        "size_MB": 88.953,
+        "included_in_handover": false
+    },
+    {
+        "relative_path": "models/last_unet_B.pth",
+        "size_bytes": 93273587,
+        "size_MB": 88.953,
+        "included_in_handover": false
+    },
+    {
+        "relative_path": "models/best_unet_B.pth",
+        "size_bytes": 93273011,
+        "size_MB": 88.952,
+        "included_in_handover": false
+    },
+    {
+        "relative_path": "models/best_unet_A.pth",
+        "size_bytes": 93272243,
+        "size_MB": 88.951,
+        "included_in_handover": false
+    },
+    {
+        "relative_path": "metadata/cache_validation.json",
+        "size_bytes": 187,
+        "size_MB": 0.0,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "metadata/Cell18F_Split_Statistics.csv",
+        "size_bytes": 113,
+        "size_MB": 0.0,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "metadata/Cell18F_Mask_Validation.csv",
+        "size_bytes": 1920040,
+        "size_MB": 1.831,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "metadata/batch_size_comparison.csv",
+        "size_bytes": 512,
+        "size_MB": 0.0,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "metadata/batch_size_benchmark.csv",
+        "size_bytes": 1241,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "metadata/empty_images_B_report.csv",
+        "size_bytes": 373,
+        "size_MB": 0.0,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "metadata/Module5_Cache_Build_Source_Audit.txt",
+        "size_bytes": 19170,
+        "size_MB": 0.018,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "metadata/Cell18F4_Rescued_Masks.csv",
+        "size_bytes": 457,
+        "size_MB": 0.0,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "metadata/Cell18F3_Resize_Comparison.csv",
+        "size_bytes": 194,
+        "size_MB": 0.0,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "metadata/branch_B_patch_report.csv",
+        "size_bytes": 263,
+        "size_MB": 0.0,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "metadata/Cell18F2_Mask_Loss_Audit.csv",
+        "size_bytes": 2718328,
+        "size_MB": 2.592,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "metadata/Cell18F5_Final_Label_Validation.csv",
+        "size_bytes": 2223013,
+        "size_MB": 2.12,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "config/batch_benchmark_config.json",
+        "size_bytes": 258,
+        "size_MB": 0.0,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "config/training_config.json",
+        "size_bytes": 1564,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "config/unet_config.json",
+        "size_bytes": 1289,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "config/dataloader_config.json",
+        "size_bytes": 371,
+        "size_MB": 0.0,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "config/module5_config.json",
+        "size_bytes": 1295,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "results/Module5_Test_Visualization/BraTS20_Training_350_z100_idx07039.png",
+        "size_bytes": 109370,
+        "size_MB": 0.104,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "results/Module5_Test_Visualization/BraTS20_Training_297_z084_idx05568.png",
+        "size_bytes": 134267,
+        "size_MB": 0.128,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "results/Module5_Test_Visualization/BraTS20_Training_224_z105_idx04398.png",
+        "size_bytes": 89631,
+        "size_MB": 0.085,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "results/Module5_Test_Visualization/BraTS20_Training_011_z042_idx00042.png",
+        "size_bytes": 94890,
+        "size_MB": 0.09,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "results/Module5_Test_Visualization/BraTS20_Training_336_z032_idx06322.png",
+        "size_bytes": 69933,
+        "size_MB": 0.067,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "cache/test/cache_state.json",
+        "size_bytes": 277,
+        "size_MB": 0.0,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "cache/test/manifest.csv",
+        "size_bytes": 330205,
+        "size_MB": 0.315,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "cache/development_rebuild/cache_validation.json",
+        "size_bytes": 631,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "cache/development_rebuild/branch_B_correction_report.json",
+        "size_bytes": 559,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "cache/development_rebuild/cache_state.json",
+        "size_bytes": 9858,
+        "size_MB": 0.009,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "cache/development_rebuild/branch_B_correction_state.json",
+        "size_bytes": 9689,
+        "size_MB": 0.009,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "cache/development_rebuild/X_A.npy",
+        "size_bytes": 679624832,
+        "size_MB": 648.141,
+        "included_in_handover": false
+    },
+    {
+        "relative_path": "cache/development_rebuild/manifest.csv",
+        "size_bytes": 1975698,
+        "size_MB": 1.884,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "cache/development_rebuild/X_B_before_correction.npy",
+        "size_bytes": 679624832,
+        "size_MB": 648.141,
+        "included_in_handover": false
+    },
+    {
+        "relative_path": "cache/development_rebuild/branch_B_normalization_patch.csv",
+        "size_bytes": 263,
+        "size_MB": 0.0,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "cache/development_rebuild/Y_B.npy",
+        "size_bytes": 679624832,
+        "size_MB": 648.141,
+        "included_in_handover": false
+    },
+    {
+        "relative_path": "cache/development_rebuild/cache_patient_statistics.csv",
+        "size_bytes": 10958,
+        "size_MB": 0.01,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "cache/development_rebuild/X_B.npy",
+        "size_bytes": 679624832,
+        "size_MB": 648.141,
+        "included_in_handover": false
+    },
+    {
+        "relative_path": "cache/development_rebuild/Y_A.npy",
+        "size_bytes": 679624832,
+        "size_MB": 648.141,
+        "included_in_handover": false
+    },
+    {
+        "relative_path": "cache/development_rebuild/branch_B_corrected_patch_report.csv",
+        "size_bytes": 276,
+        "size_MB": 0.0,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "cache/development/cache_state.json",
+        "size_bytes": 9246,
+        "size_MB": 0.009,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "cache/development/manifest.csv",
+        "size_bytes": 1975698,
+        "size_MB": 1.884,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "postprocessing/validation/Branch_A_validation_postprocessed.npy",
+        "size_bytes": 118472832,
+        "size_MB": 112.984,
+        "included_in_handover": false
+    },
+    {
+        "relative_path": "postprocessing/validation/Branch_B_validation_postprocessed.npy",
+        "size_bytes": 118472832,
+        "size_MB": 112.984,
+        "included_in_handover": false
+    },
+    {
+        "relative_path": "postprocessing/validation/Module6_Postprocessing_Summary.json",
+        "size_bytes": 1789,
+        "size_MB": 0.002,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "postprocessing/validation/Module6_Postprocessing_Comparison.csv",
+        "size_bytes": 844,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "postprocessing/validation/Branch_B_postprocessing_metrics.csv",
+        "size_bytes": 704131,
+        "size_MB": 0.672,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "postprocessing/validation/Branch_A_postprocessing_metrics.csv",
+        "size_bytes": 698839,
+        "size_MB": 0.666,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "predictions/development/validation_raw/Branch_B_validation_metrics.csv",
+        "size_bytes": 562778,
+        "size_MB": 0.537,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "predictions/development/validation_raw/Branch_B_validation_probability.npy",
+        "size_bytes": 236945536,
+        "size_MB": 225.969,
+        "included_in_handover": false
+    },
+    {
+        "relative_path": "predictions/development/validation_raw/Module6_Validation_Raw_Comparison.csv",
+        "size_bytes": 553,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "predictions/development/validation_raw/Branch_A_validation_metrics.csv",
+        "size_bytes": 555314,
+        "size_MB": 0.53,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "predictions/development/validation_raw/Module6_Validation_Raw_Summary.json",
+        "size_bytes": 1177,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "predictions/development/validation_raw/Branch_A_validation_probability.npy",
+        "size_bytes": 236945536,
+        "size_MB": 225.969,
+        "included_in_handover": false
+    },
+    {
+        "relative_path": "predictions/development/validation_raw/Branch_B_validation_prediction.npy",
+        "size_bytes": 118472832,
+        "size_MB": 112.984,
+        "included_in_handover": false
+    },
+    {
+        "relative_path": "predictions/development/validation_raw/Branch_A_validation_prediction.npy",
+        "size_bytes": 118472832,
+        "size_MB": 112.984,
+        "included_in_handover": false
+    },
+    {
+        "relative_path": "evaluation/cell54/Module6_Cell54_Global_Error_Comparison.csv",
+        "size_bytes": 1349,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell54/Module6_Cell54_Worst_Patients.csv",
+        "size_bytes": 6591,
+        "size_MB": 0.006,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell54/Module6_Cell54_Error_Categories.csv",
+        "size_bytes": 1446,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell54/Module6_Cell54_Error_Analysis_Summary.json",
+        "size_bytes": 21087,
+        "size_MB": 0.02,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell54/Module6_Cell54_PerPatient_Error_Analysis.csv",
+        "size_bytes": 34566,
+        "size_MB": 0.033,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell54/Module6_Cell54_Worst_Slices.csv",
+        "size_bytes": 10421,
+        "size_MB": 0.01,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell54/Module6_Cell54_PerSlice_Error_Analysis.csv",
+        "size_bytes": 3112500,
+        "size_MB": 2.968,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell52b/Cell52B_Fallback_Summary.json",
+        "size_bytes": 760,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell52b/Cell52B_PerSlice_Fallback_Comparison.csv",
+        "size_bytes": 803490,
+        "size_MB": 0.766,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell53/Module6_Final_Status.txt",
+        "size_bytes": 256,
+        "size_MB": 0.0,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell53/Module6_Cell53_Final_Acceptance.json",
+        "size_bytes": 1224,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell57/Module6_Final_Technical_Report.md",
+        "size_bytes": 3746,
+        "size_MB": 0.004,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell55/Branch_A_Selected_Cases.csv",
+        "size_bytes": 2310,
+        "size_MB": 0.002,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell55/Branch_B_Selected_Cases.csv",
+        "size_bytes": 2274,
+        "size_MB": 0.002,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell55/Module6_Cell55_Visual_Analysis_Summary.json",
+        "size_bytes": 910,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell55/Branch_A_Failure_Analysis.png",
+        "size_bytes": 592141,
+        "size_MB": 0.565,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell55/Module6_Cell55_All_Selected_Cases.csv",
+        "size_bytes": 4221,
+        "size_MB": 0.004,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell55/Branch_B_Failure_Analysis.png",
+        "size_bytes": 680103,
+        "size_MB": 0.649,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell52/Cell52_Mask_Comparison.csv",
+        "size_bytes": 387,
+        "size_MB": 0.0,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell52/Cell52_Alignment_Overlay.png",
+        "size_bytes": 376754,
+        "size_MB": 0.359,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell52/Cell52_Final_Alignment_Summary.json",
+        "size_bytes": 1827,
+        "size_MB": 0.002,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell52/Cell52_PerSlice_Alignment.csv",
+        "size_bytes": 563989,
+        "size_MB": 0.538,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell56/Module6_Cell56_Final_Report.md",
+        "size_bytes": 1078,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell56/Module6_Cell56_Final_Error_Synthesis.json",
+        "size_bytes": 1551,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell56/Module6_Cell56_Patient_Error_Priority.csv",
+        "size_bytes": 12118,
+        "size_MB": 0.012,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell56/Module6_Cell56_Error_Category_Comparison.csv",
+        "size_bytes": 688,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "evaluation/cell56/Module6_Cell56_Critical_Error_Comparison.csv",
+        "size_bytes": 106,
+        "size_MB": 0.0,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "localization/validation/Module6_Localization_Summary.json",
+        "size_bytes": 1531,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "localization/validation/Branch_B_components.csv",
+        "size_bytes": 835212,
+        "size_MB": 0.797,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "localization/validation/Module6_Localization_Comparison.csv",
+        "size_bytes": 911,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "localization/validation/Branch_A_slice_localization.csv",
+        "size_bytes": 437551,
+        "size_MB": 0.417,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "localization/validation/Branch_A_patient_localization.csv",
+        "size_bytes": 4403,
+        "size_MB": 0.004,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "localization/validation/Branch_B_slice_localization.csv",
+        "size_bytes": 443790,
+        "size_MB": 0.423,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "localization/validation/Branch_B_patient_localization.csv",
+        "size_bytes": 4394,
+        "size_MB": 0.004,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "localization/validation/Branch_A_components.csv",
+        "size_bytes": 636012,
+        "size_MB": 0.607,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "visualizations/validation/Branch_A_Validation_Visualization.png",
+        "size_bytes": 323313,
+        "size_MB": 0.308,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "visualizations/validation/Module6_Visualization_Summary.json",
+        "size_bytes": 666,
+        "size_MB": 0.001,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "visualizations/validation/Module6_Branch_AB_Visualization.png",
+        "size_bytes": 371904,
+        "size_MB": 0.355,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "visualizations/validation/Branch_B_Validation_Visualization.png",
+        "size_bytes": 398548,
+        "size_MB": 0.38,
+        "included_in_handover": true
+    },
+    {
+        "relative_path": "visualizations/validation/Module6_Visualization_Selected_Cases.csv",
+        "size_bytes": 404,
+        "size_MB": 0.0,
+        "included_in_handover": true
+    }
+]

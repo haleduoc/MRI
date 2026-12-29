@@ -1,4 +1,6 @@
-"""Module 3 - Phần 2: Áp dụng bộ tham số chuẩn đúc kết từ Phần 1 cho toàn bộ 368 bệnh nhân (57.040 lát cắt).
+"""BẢN LƯU R/S/C: không chạy cho quy trình train/validation/test hiện tại.
+
+Module 3 - Phần 2: Áp dụng bộ tham số chuẩn đúc kết từ Phần 1 cho toàn bộ 368 bệnh nhân (57.040 lát cắt).
 
 Quy trình thực thi toàn cục:
 1. Quét toàn bộ 368 bệnh nhân hợp lệ từ bảng phan_chia_benh_nhan.csv (Module 2).

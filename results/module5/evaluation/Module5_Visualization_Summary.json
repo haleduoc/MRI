@@ -1,0 +1,15 @@
+{
+  "module": "Module 5",
+  "experiment": "Test Visualization and Error Analysis",
+  "test_patients": 55,
+  "test_slices": 7344,
+  "threshold": 0.5,
+  "selected_cases": 5,
+  "branches": [
+    "A",
+    "B"
+  ],
+  "visualization_directory": "/kaggle/working/module5_6/results/Module5_Test_Visualization",
+  "error_analysis": "/kaggle/working/module5_6/evaluation/Module5_Test_Error_Analysis.csv",
+  "selected_cases_csv": "/kaggle/working/module5_6/evaluation/Module5_Test_Selected_Cases.csv"
+}

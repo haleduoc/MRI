@@ -43,5 +43,11 @@
     "aspect_ratio_preserved": true,
     "resize_scale_to_128": 0.633663,
     "pixel_area_factor_to_original": 2.490479
-  }
+  },
+  "excluded_positive_slices_by_split": {
+    "train": 12,
+    "validation": 2,
+    "test": 1
+  },
+  "excluded_positive_slice_reason": "brain_pixels < 500 trên FLAIR; quy tắc lọc không dùng nhãn WT"
 }

@@ -1,0 +1,24 @@
+{
+    "method": "Watershed + Morphology ROI",
+    "base_method": "E3_Watershed",
+    "base_config": {
+        "method": "Marker-controlled Watershed",
+        "input": "P3_BF_Std_sr25",
+        "low_percentile": 50,
+        "high_percentile": 90,
+        "evaluation_space": "original_240x240",
+        "split": "validation"
+    },
+    "roi": [
+        20,
+        222,
+        13,
+        215
+    ],
+    "opening_kernel": 3,
+    "closing_kernel": 5,
+    "min_component_area": 100,
+    "hole_filling": true,
+    "evaluation_space": "original_240x240",
+    "split": "validation"
+}

@@ -1,0 +1,21 @@
+{
+    "method": "E1_Otsu",
+    "split": "validation",
+    "patients": 55,
+    "total_slices": 7231,
+    "positive_slices": 3597,
+    "negative_slices": 3634,
+    "mean_dice_all": 0.2274275414489443,
+    "mean_dice_positive": 0.4571944821288063,
+    "mean_iou_positive": 0.37185946406525033,
+    "mean_patient_dice": 0.22107382243611082,
+    "global_dice": 0.20226259596478588,
+    "global_iou": 0.1125095331002102,
+    "global_precision": 0.11362610243651011,
+    "global_recall": 0.9196746748844191,
+    "negative_slice_fp_rate": 1.0,
+    "positive_slice_miss_rate": 0.0027800945232137894,
+    "total_tp": 4915823,
+    "total_fp": 38347326,
+    "total_fn": 429353
+}

@@ -1,0 +1,18 @@
+{
+    "cell": "50",
+    "patients": 55,
+    "slices": 7231,
+    "best_A_candidate": "A_rotate_180",
+    "best_A_dice": 0.999989150279479,
+    "best_B_candidate": "B_pre_rotate_180",
+    "best_B_dice": 0.999996494265079,
+    "baseline_A_dice": 0.024992084557637736,
+    "baseline_B_dice": 0.02499911878761416,
+    "tested_A_orientations": 8,
+    "tested_B_transformations": 16,
+    "training": false,
+    "inference": false,
+    "test_access": false,
+    "cache_modified": false,
+    "checkpoint_modified": false
+}

@@ -1,0 +1,32 @@
+{
+    "Branch_A": {
+        "branch": "Branch_A",
+        "validation_patients": 55,
+        "validation_slices": 7231,
+        "positive_slices": 3194,
+        "empty_prediction_slices": 4037,
+        "total_components": 4064,
+        "total_predicted_pixels": 1463726,
+        "mean_components_per_positive_slice": 1.2723857232310583,
+        "mean_components_per_patient": 73.89090909090909,
+        "inference_seconds": 4.47406268119812,
+        "component_csv": "/kaggle/working/module5_6/localization/validation/Branch_A_components.csv",
+        "slice_csv": "/kaggle/working/module5_6/localization/validation/Branch_A_slice_localization.csv",
+        "patient_csv": "/kaggle/working/module5_6/localization/validation/Branch_A_patient_localization.csv"
+    },
+    "Branch_B": {
+        "branch": "Branch_B",
+        "validation_patients": 55,
+        "validation_slices": 7231,
+        "positive_slices": 3313,
+        "empty_prediction_slices": 3918,
+        "total_components": 5188,
+        "total_predicted_pixels": 2529676,
+        "mean_components_per_positive_slice": 1.565952309085421,
+        "mean_components_per_patient": 94.32727272727273,
+        "inference_seconds": 4.5862812995910645,
+        "component_csv": "/kaggle/working/module5_6/localization/validation/Branch_B_components.csv",
+        "slice_csv": "/kaggle/working/module5_6/localization/validation/Branch_B_slice_localization.csv",
+        "patient_csv": "/kaggle/working/module5_6/localization/validation/Branch_B_patient_localization.csv"
+    }
+}

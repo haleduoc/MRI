@@ -1,0 +1,16 @@
+{
+    "cell": "51",
+    "validation_patients": 55,
+    "validation_slices": 7231,
+    "best_A_candidate": "A_rotate180_minmax",
+    "best_A_MAE": 0.0,
+    "best_A_exact_slices": 7231,
+    "best_B_candidate": "B_rotate180_percentile",
+    "best_B_MAE": 0.0,
+    "best_B_exact_slices": 7231,
+    "training": false,
+    "inference": false,
+    "test_access": false,
+    "cache_modified": false,
+    "checkpoint_modified": false
+}

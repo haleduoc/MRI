@@ -1,0 +1,73 @@
+{
+  "seed": 42,
+  "input_size": [
+    128,
+    128
+  ],
+  "development": {
+    "train_patients": 258,
+    "validation_patients": 55,
+    "train_slices": 34250,
+    "validation_slices": 7231,
+    "development_slices": 41481
+  },
+  "test": {
+    "patients": 55,
+    "slices": 7344,
+    "used_during_training": false
+  },
+  "branch_A": {
+    "normalization": "MinMax",
+    "resize": [
+      128,
+      128
+    ],
+    "interpolation": "INTER_LINEAR"
+  },
+  "branch_B": {
+    "roi": [
+      41,
+      201,
+      13,
+      215
+    ],
+    "normalization": "MinMax",
+    "bilateral": {
+      "d": 5,
+      "sigmaColor": 25,
+      "sigmaSpace": 3
+    },
+    "resize": [
+      128,
+      128
+    ],
+    "interpolation": "INTER_LINEAR",
+    "normalization_fallback": {
+      "condition": "P99 - P1 <= 1e-8",
+      "method": "slice_max",
+      "preserve_roi": true,
+      "preserve_bilateral_filter": true
+    }
+  },
+  "module3_roi_reference": [
+    39,
+    204,
+    13,
+    215
+  ],
+  "mask": {
+    "interpolation": "INTER_NEAREST",
+    "values": [
+      0,
+      1
+    ]
+  },
+  "paths": {
+    "brats_root": "/Users/kabe/Documents/MRI/results/module1/Kết_quả_chuẩn_hoá_RAS/nifti",
+    "wt_root": "/Users/kabe/Documents/MRI/results/module1/Kết_quả_chuẩn_hoá_RAS/nifti"
+  },
+  "output_size": [
+    128,
+    128
+  ]
+}

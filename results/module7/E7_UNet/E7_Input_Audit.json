@@ -1,0 +1,19 @@
+{
+    "method": "E7_UNet",
+    "device": "cpu",
+    "branch_A_found": true,
+    "branch_B_found": true,
+    "checkpoint_candidates": {
+        "A": [
+            "/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/models/best_unet_A.pth"
+        ],
+        "B": [
+            "/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete/module5_6/models/best_unet_B.pth"
+        ]
+    },
+    "files_found": 8,
+    "zip_members_found": 0,
+    "checkpoint_compatibility_verified": false,
+    "test_used": false,
+    "training_performed": false
+}

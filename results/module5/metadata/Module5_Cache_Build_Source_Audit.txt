@@ -1,0 +1,811 @@
+MODULE 5 ORIGINAL CACHE BUILD SOURCE AUDIT
+===========================================================================
+L1507 | def preprocess_A(image):
+L1526 | def preprocess_B(image):
+L1647 | image_A = preprocess_A(image)
+L1648 | image_B = preprocess_B(image)
+L2724 | from numpy.lib.format import open_memmap
+L2768 | dev_df["cache_index"] = np.arange(len(dev_df))
+L2823 | def preprocess_A(image):
+L2842 | def preprocess_B(image):
+L2894 | def adaptive_mask_resize(mask):
+L2946 | state_path = CACHE_DIR / "cache_state.json"
+L2982 | name: open_memmap(path, mode="r+")
+L3013 | name: open_memmap(
+L3072 | idx = int(row.cache_index)
+L3078 | image_A = preprocess_A(image)
+L3079 | image_B = preprocess_B(image)
+L3081 | mask_A, fallback_A = adaptive_mask_resize(
+L3085 | mask_B, fallback_B = adaptive_mask_resize(
+L3731 | def preprocess_A(
+L3753 | def preprocess_B(
+L3799 | def adaptive_mask_resize(
+L3845 | resized, _ = adaptive_mask_resize(
+L4012 | image_A = preprocess_A(original)
+L4013 | image_B = preprocess_B(original)
+L4015 | mask_A, meta_A = adaptive_mask_resize(mask)
+L4017 | mask_B, meta_B = adaptive_mask_resize(
+L4141 | mask_A, _ = adaptive_mask_resize(
+L4153 | mask_B, _ = adaptive_mask_resize(
+L4981 | "cache_index",
+L4987 | manifest.to_csv(
+L5001 | state_path = CACHE_DIR / "cache_state.json"
+L5028 | arr = np.lib.format.open_memmap(
+L5055 | name: np.lib.format.open_memmap(
+L5122 | xa = preprocess_A(image)
+L5124 | ya, _ = adaptive_mask_resize(mask)
+L5127 | xb = preprocess_B(image)
+L5135 | yb, _ = adaptive_mask_resize(
+L5178 | temp_path = CACHE_DIR / "cache_state.tmp"
+L5246 | def adaptive_mask_resize(
+L5307 | Y_A = np.lib.format.open_memmap(
+L5312 | Y_B = np.lib.format.open_memmap(
+L5344 | idx = int(row.cache_index)
+L5352 | ya, _ = adaptive_mask_resize(
+L5364 | yb, _ = adaptive_mask_resize(
+L5368 | Y_A[idx] = ya
+L5369 | Y_B[idx] = yb
+L5384 | state_path = CACHE_DIR / "cache_state.json"
+L5577 | (CACHE_DIR / "cache_state.json").read_text()
+L5607 | manifest["cache_index"].to_numpy(),
+L5800 | expected_A = preprocess_A(image)
+L5801 | expected_B = preprocess_B(image)
+L5803 | expected_YA, _ = adaptive_mask_resize(mask)
+L5805 | expected_YB, _ = adaptive_mask_resize(
+L5929 | "cache_state.json",
+L6089 | "cache_index": idx,
+L6209 | STATE_PATH = CACHE_DIR / "cache_state.json"
+L6222 | def preprocess_B(image):
+L6326 | idx = int(row.cache_index)
+L6342 | repaired = preprocess_B(image)
+L6351 | "cache_index": idx,
+L6466 | CACHE_DIR / "cache_state.json",
+L6495 | (CACHE_DIR / "cache_state.json").read_text()
+L6582 | (CACHE_DIR / "cache_state.json").read_text()
+L6640 | "cache_index"
+L8520 | assert "cache_index" in manifest.columns
+L8555 | "cache_index"
+L8560 | "cache_index"
+L9838 | test_df["cache_index"] = np.arange(
+L9910 | arrays[name] = np.lib.format.open_memmap(
+L9969 | idx = int(row["cache_index"])
+L9976 | xa = preprocess_A(image)
+L9979 | xb = preprocess_B(image)
+L9982 | ya, _ = adaptive_mask_resize(mask)
+L9984 | yb, _ = adaptive_mask_resize(
+L10136 | state_path = CACHE_DIR / "cache_state.json"
+L10991 | ["patient_id", "slice_index", "cache_index"]
+L10998 | assert per_slice["cache_index"].notna().all()
+L11000 | per_slice["cache_index"] = (
+L11001 | per_slice["cache_index"].astype(int)
+L11012 | idx = int(row["cache_index"])
+L11117 | "cache_index": idx,
+L12393 | "cache/development/cache_state.json",
+L12396 | "cache/test/cache_state.json"
+L13761 | STATE_PATH = DEV_DIR / "cache_state.json"
+L15642 | STATE_PATH = CACHE / "cache_state.json"
+L15645 | assert STATE_PATH.exists(), "Missing cache_state.json"
+L15669 | val_indices = val_df["cache_index"].to_numpy(
+L15685 | "cache_index",
+L15729 | "cache_index"
+L15733 | val_df["cache_index"].isin(patch_indices)
+L15738 | (manifest["cache_index"].isin(patch_indices))
+L15749 | ["patient_id", "slice_index", "cache_index"]
+L15907 | "cache_state.json",
+L16041 | state_path = dev / "cache_state.json"
+L16199 | r"open_memmap",
+L16207 | r"cache_state",
+L16208 | r"cache_index",
+L16250 | r"open_memmap",
+L16257 | r"cache_state",
+
+
+CACHE BUILD CONTEXT
+
+===========================================================================
+from pathlib import Path
+import numpy as np
+import pandas as pd
+import nibabel as nib
+import cv2
+import json
+import hashlib
+import gc
+from tqdm.auto import tqdm
+from numpy.lib.format import open_memmap
+
+PROJECT_DIR = Path("/kaggle/working/module5_6")
+
+CONFIG_PATH = (
+    PROJECT_DIR / "config/module5_config.json"
+)
+
+config = json.loads(
+    CONFIG_PATH.read_text(encoding="utf-8")
+)
+
+GROUP_ROOT = Path(config["paths"]["group_root"])
+BRATS_ROOT = Path(config["paths"]["brats_root"])
+
+
+===========================================================================
+signature = hashlib.sha256(
+    (
+        json.dumps(config, sort_keys=True)
+        + manifest_text
+    ).encode("utf-8")
+).hexdigest()
+
+manifest_path = CACHE_DIR / "manifest.csv"
+
+state_path = CACHE_DIR / "cache_state.json"
+
+array_paths = {
+    "X_A": CACHE_DIR / "X_A.npy",
+    "Y_A": CACHE_DIR / "Y_A.npy",
+    "X_B": CACHE_DIR / "X_B.npy",
+    "Y_B": CACHE_DIR / "Y_B.npy"
+}
+
+expected_shape = (N, 128, 128)
+
+# Kiem tra khoi phuc cache
+
+if state_path.exists():
+
+
+===========================================================================
+    assert manifest_path.exists()
+
+    old_manifest = manifest_path.read_text()
+
+    assert old_manifest == manifest_text, (
+        "Manifest khong khop!"
+    )
+
+    arrays = {
+        name: open_memmap(path, mode="r+")
+        for name, path in array_paths.items()
+    }
+
+    for arr in arrays.values():
+
+        assert arr.shape == expected_shape
+        assert arr.dtype == np.uint8
+
+    completed = set(
+        state["completed_patients"]
+    )
+
+    assert completed.issubset(patient_ids)
+
+
+===========================================================================
+
+    completed = set()
+
+    manifest_path.write_text(
+        manifest_text,
+        encoding="utf-8"
+    )
+
+    arrays = {
+        name: open_memmap(
+            path,
+            mode="w+",
+            dtype=np.uint8,
+            shape=expected_shape
+        )
+        for name, path in array_paths.items()
+    }
+
+    state = {
+        "signature": signature,
+        "completed_patients": [],
+        "patient_statistics": {},
+        "status": "building"
+    }
+
+===========================================================================
+
+manifest.insert(
+    0,
+    "cache_index",
+    np.arange(N)
+)
+
+manifest_path = CACHE_DIR / "manifest.csv"
+
+manifest.to_csv(
+    manifest_path,
+    index=False
+)
+
+# 4. CREATE NUMPY MEMORY-MAPPED ARRAYS
+
+names = ["X_A", "Y_A", "X_B", "Y_B"]
+
+cache_files = {
+    name: CACHE_DIR / f"{name}.npy"
+    for name in names
+}
+
+state_path = CACHE_DIR / "cache_state.json"
+
+if state_path.exists():
+
+    state = json.loads(state_path.read_text())
+
+    assert state["total_slices"] == N
+
+    for name in names:
+        assert cache_files[name].exists()
+
+    print("RESUME MODE")
+
+else:
+
+    existing = [
+        p.name for p in cache_files.values()
+        if p.exists()
+    ]
+
+    assert len(existing) == 0, (
+        "Phat hien cache cu khong co state. "
+        "Khong tu dong ghi de."
+    )
+
+    for name in names:
+
+        arr = np.lib.format.open_memmap(
+            cache_files[name],
+            mode="w+",
+            dtype=np.uint8,
+            shape=(N, H, W)
+        )
+
+        arr.flush()
+        del arr
+
+    state = {
+        "status": "running",
+        "total_patients": 313,
+        "total_slices": N,
+        "completed_patients": [],
+        "branch_A": "MinMax + Resize",
+        "branch_B": "Fixed ROI + MinMax + Bilateral + Resize",
+        "mask_method": "Nearest + adaptive fallback"
+    }
+
+    state_path.write_text(
+        json.dumps(state, indent=2)
+    )
+
+# 5. OPEN ARRAYS
+
+arrays = {
+    name: np.lib.format.open_memmap(
+        cache_files[name],
+        mode="r+"
+    )
+    for name in names
+}
+
+# 6. RESUME PATIENT PROCESSING
+
+completed = set(state["completed_patients"])
+
+patient_statistics = []
+
+if len(completed) > 0:
+
+
+===========================================================================
+        patient_statistics
+    ).to_csv(
+        stats_path,
+        index=False
+    )
+
+    state["completed_patients"] = sorted(completed)
+    state["status"] = "running"
+
+    temp_path = CACHE_DIR / "cache_state.tmp"
+
+    temp_path.write_text(
+        json.dumps(state, indent=2)
+    )
+
+    temp_path.replace(state_path)
+
+    del flair_volume, wt_volume
+
+# 7. FINALIZE
+
+for arr in arrays.values():
+    arr.flush()
+
+
+===========================================================================
+                interpolation=cv2.INTER_NEAREST
+            ).any()
+        )
+    }
+
+    return resized, metadata
+
+
+# 2. Mo cache mask
+Y_A = np.lib.format.open_memmap(
+    CACHE_DIR / "Y_A.npy",
+    mode="r+"
+)
+
+Y_B = np.lib.format.open_memmap(
+    CACHE_DIR / "Y_B.npy",
+    mode="r+"
+)
+
+manifest = pd.read_csv(
+    CACHE_DIR / "manifest.csv"
+)
+
+assert len(manifest) == 41481
+assert Y_A.shape == (41481, 128, 128)
+assert Y_B.shape == (41481, 128, 128)
+
+# 3. Xu ly lai mask theo tung benh nhan
+
+
+===========================================================================
+        roi_mask = original_mask[
+            x0:x1,
+            y0:y1
+        ]
+
+        yb, _ = adaptive_mask_resize(
+            roi_mask
+        )
+
+        Y_A[idx] = ya
+        Y_B[idx] = yb
+
+        positive_A += int(ya.any())
+        positive_B += int(yb.any())
+
+    Y_A.flush()
+    Y_B.flush()
+
+# 4. Dong cache
+Y_A.flush()
+Y_B.flush()
+
+del Y_A, Y_B
+
+# 5. Cap nhat trang thai cache
+state_path = CACHE_DIR / "cache_state.json"
+
+state = json.loads(
+    state_path.read_text()
+)
+
+state["mask_method"] = (
+    "Nearest Neighbor + Adaptive Fallback"
+)
+
+state["mask_rebuilt"] = True
+state["status"] = "completed"
+
+state_path.write_text(
+    json.dumps(state, indent=2)
+
+===========================================================================
+PROJECT_DIR = Path("/kaggle/working/module5_6")
+CACHE_DIR = PROJECT_DIR / "cache/development"
+
+config = json.loads(
+    (PROJECT_DIR / "config/module5_config.json")
+    .read_text()
+)
+
+state = json.loads(
+    (CACHE_DIR / "cache_state.json").read_text()
+)
+
+manifest = pd.read_csv(
+    CACHE_DIR / "manifest.csv"
+)
+
+assert state["status"] == "completed"
+assert len(state["completed_patients"]) == 313
+
+arrays = {
+    name: np.load(
+        CACHE_DIR / f"{name}.npy",
+        mmap_mode="r"
+    )
+
+===========================================================================
+
+print("\n6. TAO CHECKSUM")
+
+for name in [
+    "X_A.npy",
+    "Y_A.npy",
+    "X_B.npy",
+    "Y_B.npy",
+    "manifest.csv",
+    "cache_state.json",
+    "cache_patient_statistics.csv"
+]:
+
+    path = CACHE_DIR / name
+
+    checksums[name] = sha256_file(path)
+
+    print(name, checksums[name][:16])
+
+checksum_path = CACHE_DIR / "checksums.json"
+
+checksum_path.write_text(
+    json.dumps(checksums, indent=2)
+)
+
+===========================================================================
+import nibabel as nib
+import cv2
+import json
+import hashlib
+
+PROJECT_DIR = Path("/kaggle/working/module5_6")
+CACHE_DIR = PROJECT_DIR / "cache/development"
+
+CONFIG_PATH = PROJECT_DIR / "config/module5_config.json"
+STATE_PATH = CACHE_DIR / "cache_state.json"
+
+config = json.loads(CONFIG_PATH.read_text())
+state = json.loads(STATE_PATH.read_text())
+
+BRATS_ROOT = Path(config["paths"]["brats_root"])
+
+x0, x1, y0, y1 = config["branch_B"]["roi"]
+OUT_SIZE = tuple(config["input_size"])
+manifest = pd.read_csv(CACHE_DIR / "manifest.csv")
+
+# Cap nhat ham tien xu ly nhanh B
+
+def preprocess_B(image):
+
+
+===========================================================================
+PROJECT_DIR = Path("/kaggle/working/module5_6")
+CACHE_DIR = PROJECT_DIR / "cache/development"
+
+required_files = [
+    CACHE_DIR / "X_A.npy",
+    CACHE_DIR / "Y_A.npy",
+    CACHE_DIR / "X_B.npy",
+    CACHE_DIR / "Y_B.npy",
+    CACHE_DIR / "manifest.csv",
+    CACHE_DIR / "cache_state.json",
+    CACHE_DIR / "cache_patient_statistics.csv",
+    CACHE_DIR / "checksums.json",
+    PROJECT_DIR / "config/module5_config.json",
+    PROJECT_DIR / "metadata/cache_validation.json"
+]
+
+print("1. KIEM TRA FILE")
+
+missing = []
+
+for p in required_files:
+
+    if p.exists():
+
+
+===========================================================================
+
+        print(f"[MISSING] {p.name}")
+        missing.append(p.name)
+
+assert not missing, f"Thieu file: {missing}"
+
+print("\n2. KIEM TRA TRANG THAI CACHE")
+
+state = json.loads(
+    (CACHE_DIR / "cache_state.json").read_text()
+)
+
+report = json.loads(
+    (PROJECT_DIR / "metadata/cache_validation.json")
+    .read_text()
+)
+
+config = json.loads(
+    (PROJECT_DIR / "config/module5_config.json")
+    .read_text()
+)
+
+print("Cache status:", state["status"])
+print("Validation status:", report["status"])
+
+===========================================================================
+np.random.seed(SEED)
+torch.manual_seed(SEED)
+
+if torch.cuda.is_available():
+    torch.cuda.manual_seed_all(SEED)
+
+assert torch.cuda.is_available(), "Chua bat GPU"
+
+state = json.loads(
+    (CACHE_DIR / "cache_state.json").read_text()
+)
+
+assert state["status"] == "completed"
+
+manifest = pd.read_csv(
+    CACHE_DIR / "manifest.csv"
+)
+
+# Kiem tra patient split
+
+train_patients = set(
+    manifest.loc[
+        manifest["split"] == "train",
+        "patient_id"
+
+===========================================================================
+
+shape = (N, 128, 128)
+
+arrays = {}
+
+for name in ["X_A", "Y_A", "X_B", "Y_B"]:
+
+    path = CACHE_DIR / f"{name}.npy"
+
+    arrays[name] = np.lib.format.open_memmap(
+        path,
+        mode="w+",
+        dtype=np.uint8,
+        shape=shape
+    )
+
+print("\nAllocated test arrays:", shape)
+
+# ============================================================
+# 6. BRANCH B ROI
+# ============================================================
+
+x0, x1, y0, y1 = map(
+    int,
+
+===========================================================================
+    "positive_A": positive_A,
+    "positive_B": positive_B,
+    "empty_A": empty_A,
+    "empty_B": empty_B,
+    "input_size": [128, 128],
+    "mask_resize": "adaptive_mask_resize",
+    "branches": ["A", "B"]
+}
+
+state_path = CACHE_DIR / "cache_state.json"
+
+state_path.write_text(
+    json.dumps(
+        state,
+        indent=2
+    )
+)
+
+print("\n" + "=" * 65)
+print("CELL 27B PASS!")
+print("=" * 65)
+
+print("Test patients:", len(completed_patients))
+print("Test slices:", N)
+
+===========================================================================
+        print("[ADD]", relative)
+
+# ============================================================
+# 4. INCLUDE CACHE METADATA ONLY
+# ============================================================
+
+cache_files = [
+
+    "cache/development/manifest.csv",
+    "cache/development/cache_state.json",
+
+    "cache/test/manifest.csv",
+    "cache/test/cache_state.json"
+]
+
+for name in cache_files:
+
+    path = PROJECT_DIR / name
+
+    if path.exists():
+
+        files_to_add[
+            f"module5_6/{name}"
+        ] = path
+
+        print("[ADD CACHE METADATA]", name)
+
+
+===========================================================================
+print("=" * 75)
+print("CELL 36 - DEVELOPMENT DATA AUDIT")
+print("=" * 75)
+
+ROOT = Path("/kaggle/working/module5_6")
+
+DEV_DIR = ROOT / "cache/development"
+
+MANIFEST_PATH = DEV_DIR / "manifest.csv"
+STATE_PATH = DEV_DIR / "cache_state.json"
+CONFIG_PATH = ROOT / "config/module5_config.json"
+
+# ------------------------------------------------------------
+# 1. VERIFY DEVELOPMENT FILES
+# ------------------------------------------------------------
+
+assert MANIFEST_PATH.exists(), "Development manifest missing!"
+assert CONFIG_PATH.exists(), "Module5 config missing!"
+
+print("\n=== DEVELOPMENT FILES ===")
+
+print("Manifest:", MANIFEST_PATH.exists())
+print("Cache state:", STATE_PATH.exists())
+
+
+===========================================================================
+
+print("=" * 75)
+print("CELL 40E - FINAL DEVELOPMENT CACHE AUDIT")
+print("=" * 75)
+
+# ------------------------------------------------------------
+# 1. READ CACHE METADATA
+# ------------------------------------------------------------
+
+STATE_PATH = CACHE / "cache_state.json"
+MANIFEST_PATH = CACHE / "manifest.csv"
+
+assert STATE_PATH.exists(), "Missing cache_state.json"
+assert MANIFEST_PATH.exists(), "Missing manifest.csv"
+
+state = json.loads(STATE_PATH.read_text())
+manifest = pd.read_csv(MANIFEST_PATH)
+
+print("\n=== CACHE STATE ===")
+print("Status:", state.get("status"))
+print("Normalization patch:",
+      state.get("normalization_patch"))
+
+print("\n=== MANIFEST ===")
+print("Total slices:", len(manifest))
+print("Columns:", manifest.columns.tolist())
+
+
+===========================================================================
+
+SEARCH_ROOTS = [
+    Path("/kaggle/working/module5_6"),
+    Path("/kaggle/working"),
+    Path("/kaggle/input/datasets/nnmmai22006/module5-full-backup-complete")
+]
+
+TARGETS = [
+    "manifest.csv",
+    "cache_state.json",
+    "X_A.npy",
+    "Y_A.npy",
+    "X_B.npy",
+    "Y_B.npy"
+]
+
+print("=" * 70)
+print("CELL 40F - CACHE LOCATION DIAGNOSTIC")
+print("=" * 70)
+
+for root in SEARCH_ROOTS:
+
+    print("\nSEARCH ROOT:", root)
+    print("Exists:", root.exists())
+
+===========================================================================
+# ------------------------------------------------------------
+# 2. VERIFY DEVELOPMENT METADATA
+# ------------------------------------------------------------
+
+print("\n=== DEVELOPMENT METADATA ===")
+
+dev = PROJECT / "cache" / "development"
+
+manifest_path = dev / "manifest.csv"
+state_path = dev / "cache_state.json"
+
+assert manifest_path.exists()
+assert state_path.exists()
+
+manifest = pd.read_csv(manifest_path)
+
+state = json.loads(
+    state_path.read_text()
+)
+
+print("Manifest rows:", len(manifest))
+print("Cache state:", state.get("status"))
+print("Splits:")
+print(manifest["split"].value_counts())
+
+===========================================================================
+# 2. FIND CACHE CREATION AND WRITE OPERATIONS
+# ------------------------------------------------------------
+
+print("\n" + "=" * 75)
+print("2. CACHE CREATION OPERATIONS")
+print("=" * 75)
+
+patterns = [
+    r"np\.save\s*\(",
+    r"open_memmap",
+    r"np\.memmap",
+    r"np\.lib\.format",
+    r"X_A\s*\[",
+    r"Y_A\s*\[",
+    r"X_B\s*\[",
+    r"Y_B\s*\[",
+    r"manifest\.to_csv",
+    r"cache_state",
+    r"cache_index",
+    r"preprocess_A\s*\(",
+    r"preprocess_B\s*\(",
+    r"adaptive_mask_resize\s*\(",
+]
+
+matches = []
+
+for i, line in enumerate(lines):
+
+    for pattern in patterns:
+
+        if re.search(pattern, line, re.IGNORECASE):
+
+
+===========================================================================
+# 3. EXTRACT IMPORTANT CACHE CODE BLOCKS
+# ------------------------------------------------------------
+
+print("\n" + "=" * 75)
+print("3. CACHE BUILD CODE CONTEXT")
+print("=" * 75)
+
+priority_patterns = [
+    r"np\.save\s*\(",
+    r"open_memmap",
+    r"np\.memmap",
+    r"X_A\s*\[",
+    r"Y_A\s*\[",
+    r"X_B\s*\[",
+    r"Y_B\s*\[",
+    r"manifest\.to_csv",
+    r"cache_state",
+]
+
+priority_lines = []
+
+for i, line in enumerate(lines):
+
+    if any(
+        re.search(p, line, re.IGNORECASE)
+        for p in priority_patterns
+    ):
+
+        priority_lines.append(i)
+
+# Merge nearby line ranges

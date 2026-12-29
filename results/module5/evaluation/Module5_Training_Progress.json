@@ -1,0 +1,12 @@
+[
+  {
+    "branch": "A",
+    "best_epoch": 16,
+    "best_val_loss": 0.1581705715666734
+  },
+  {
+    "branch": "B",
+    "best_epoch": 15,
+    "best_val_loss": 0.17595760078777836
+  }
+]
